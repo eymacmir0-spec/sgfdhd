@@ -1,0 +1,3257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1894 Afyon Lisesi | 130 Yıllık Köklü Eğitim Geleneği</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #b91c1c;
+            --accent: #d4af37;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://r.resimlink.com/WTgaSYsU.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .transition-card {
+            transition: all 0.3s ease;
+        }
+        .transition-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .hidden-page {
+            display: none;
+        }
+        .active-page {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <style>
+    :root {
+        --primary: #4f46e5;
+        --primary-light: #818cf8;
+        --secondary: #10b981;
+        --accent: #f43f5e;
+        --bg-main: #f8fafc;
+        --glass: rgba(255, 255, 255, 0.98);
+        --text-dark: #0f172a;
+        --text-light: #64748b;
+        --shadow-bot: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--bg-main); margin: 0; }
+
+    
+    #bot-launcher {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        width: 75px;
+        height: 75px;
+        background: var(--primary);
+        border-radius: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 10px 20px rgba(79, 70, 229, 0.4);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        z-index: 10000;
+        border: 2px solid rgba(255, 255, 255, 0.2);
+    }
+
+    #bot-launcher:hover { transform: scale(1.1) rotate(3deg); }
+    #bot-launcher svg { width: 35px; height: 35px; fill: white; }
+
+    
+:root {
+    --primary: #6366f1;
+    --primary-light: #818cf8;
+    --primary-dark: #4f46e5;
+    --secondary: #ec4899;
+    --text-dark: #1e293b;
+    --text-light: #64748b;
+    --glass: rgba(255, 255, 255, 0.9);
+    --shadow-bot: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+    
+    #bot-launcher {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        width: 70px;
+        height: 70px;
+        background: var(--primary);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.4);
+        transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        z-index: 10001;
+    }
+
+    #bot-launcher:hover { transform: scale(1.1) rotate(10deg); background: var(--primary-dark); }
+    #bot-launcher svg { width: 32px; fill: white; }
+
+    
+    #chat-app {
+        position: fixed;
+        bottom: 7rem;
+        right: 2rem;
+        width: 500px;
+        max-width: 95vw;
+        height: 750px;
+        max-height: 85vh;
+        background: var(--glass);
+        backdrop-filter: blur(25px);
+        border-radius: 32px;
+        box-shadow: var(--shadow-bot);
+        display: none;
+        flex-direction: column;
+        overflow: hidden;
+        z-index: 10000;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    #chat-app.visible { display: flex; animation: chatOpen 0.5s cubic-bezier(0.23, 1, 0.32, 1); }
+
+    @keyframes chatOpen {
+        from { opacity: 0; transform: translateY(30px) scale(0.95); }
+        to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    
+    .header {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        padding: 1.5rem;
+        color: white;
+        text-align: left;
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .header-info h2 { margin: 0; font-size: 1.25rem; font-weight: 800; }
+    .header-info p { margin: 2px 0 0; font-size: 0.8rem; opacity: 0.9; }
+
+    .status-dot { width: 8px; height: 8px; background: #4ade80; border-radius: 50%; display: inline-block; margin-right: 5px; box-shadow: 0 0 8px #4ade80; }
+
+    
+    #message-flow {
+        flex: 1;
+        padding: 1.5rem;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        background: #f8fafc;
+        scrollbar-width: thin;
+    }
+
+    .message {
+        max-width: 85%;
+        padding: 1rem 1.2rem;
+        border-radius: 20px;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        animation: msgFade 0.3s ease;
+    }
+
+    @keyframes msgFade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    .bot { background: white; color: var(--text-dark); align-self: flex-start; border: 1px solid #e2e8f0; border-bottom-left-radius: 4px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+    .user { background: var(--primary); color: white; align-self: flex-end; border-bottom-right-radius: 4px; }
+
+    
+    .content-block {
+        margin: 12px 0;
+        padding: 15px;
+        background: #f1f5f9;
+        border-left: 4px solid var(--primary);
+        border-radius: 8px;
+        font-size: 0.9rem;
+    }
+
+    .section-title { font-weight: 800; color: var(--primary-dark); display: block; margin-top: 15px; border-bottom: 1px solid #e2e8f0; padding-bottom: 5px; margin-bottom: 8px; }
+    .highlight { color: var(--secondary); font-weight: bold; }
+
+    
+    .pill-container { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+    .pill {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s;
+        color: var(--text-dark);
+    }
+    .pill:hover { background: var(--primary); color: white; border-color: var(--primary); transform: translateY(-2px); }
+
+    
+    .input-area {
+        padding: 1rem 1.5rem 1.5rem;
+        background: white;
+        border-top: 1px solid #f1f5f9;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+
+    #user-input {
+        flex: 1;
+        border: 2px solid #f1f5f9;
+        padding: 0.8rem 1.2rem;
+        border-radius: 12px;
+        outline: none;
+        transition: 0.3s;
+        background: #f8fafc;
+    }
+
+    #user-input:focus { border-color: var(--primary-light); background: white; box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1); }
+
+    .send-btn {
+        background: var(--primary);
+        color: white;
+        border: none;
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: 0.2s;
+    }
+
+    .send-btn:hover { background: var(--primary-dark); transform: scale(1.05); }
+
+    
+    .typing { display: none; gap: 4px; padding: 10px 20px; }
+    .dot { width: 6px; height: 6px; background: #cbd5e1; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out both; }
+    .dot:nth-child(1) { animation-delay: -0.32s; }
+    .dot:nth-child(2) { animation-delay: -0.16s; }
+    @keyframes bounce { 0%, 80%, 100% { transform: scale(0); } 40% { transform: scale(1.0); } }
+</style>
+
+
+<div id="bot-launcher" onclick="toggleChat()">
+    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+</div>
+
+<div id="chat-app">
+    <div class="header">
+        <div style="width: 45px; height: 45px; background: white; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#6366f1"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="header-info">
+            <h2>Akademik Koç 1894</h2>
+            <p><span class="status-dot"></span> Bilişsel Strateji Ortağı Online</p>
+        </div>
+    </div>
+
+    <div id="message-flow">
+        <div class="message bot">
+            Merhaba! Ben senin akademik verimlilik kütüphanenim. YKS sürecinden tut, beynin nasıl öğrendiğine kadar her konuda uzmanım.
+            <br><br><b>Neyi optimize etmek istersin?</b>
+            <div class="pill-container">
+                <button class="pill" onclick="quickAsk('Yol Haritası')">🚀 Yol Haritası</button>
+                <button class="pill" onclick="quickAsk('Hafıza Teknikleri')">⚡ Hafıza Teknikleri</button>
+                <button class="pill" onclick="quickAsk('Sayısal Taktikler')">🔢 Sayısal Sırları</button>
+                <button class="pill" onclick="quickAsk('Sınav Psikolojisi')">🧠 Mental Güç</button>
+                <button class="pill" onclick="quickAsk('Deneme Analizi')">📈 Deneme Analizi</button>
+                <button class="pill" onclick="quickAsk('Ölümcül Hatalar')">🚫 Ölümcül Hatalar</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="typing-ui" class="typing">
+        <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="user-input" placeholder="Bir soru sor veya konu seç..." onkeypress="if(event.key==='Enter')handleSend()">
+        <button class="send-btn" onclick="handleSend()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        </button>
+    </div>
+</div>
+
+
+<script>
+    const MASTER_GUIDES = {
+        YKS_MARATHON: `
+            <span class="section-title">🚀 YKS Maratonu: Stratejik Fazlar</span>
+            <div class="content-block">
+                <b>1. Temel İnşa (Eylül-Ocak):</b> Odak noktan TYT'yi %80 bitirmek ve AYT'nin temel taşlarını (Fonksiyonlar, Kelime bilgisi) oturtmaktır.
+                <br><br><b>2. AYT Yüklemesi (Şubat-Nisan):</b> Puanın asıl kaynağı burası. Limit-Türev-İntegral veya Edebiyat-Tarih ağırlığını artır.
+                <br><br><b>3. Seri Denemeler (Mayıs-Haziran):</b> Her gün bir sınav provası yap. MEB kazanım testlerini taramadan sınava girme.
+            </div>
+            <span class="section-title">💡 Kritik İpucu</span>
+            "Zamanı değil, enerjini yönet." En zor dersi günün ilk saatlerine koy (Kurbağayı Ye tekniği).
+        `,
+        BRAIN_HACK: `
+            <span class="section-title">⚡ Beyni Hackleme: Bilimsel Teknikler</span>
+            <div class="content-block">
+                <b>1. Blurting:</b> Bir konuyu oku, kitabı kapat ve boş bir kağıda her şeyi kus. Eksikleri kırmızı kalemle tamamla.
+                <br><b>2. Interleaving:</b> Sadece Matematik çalışma. 90 dk Mat - 30 dk ara - 60 dk Türkçe yap. Beyin geçişlerde daha çok nöron yakar.
+                <br><b>3. Dual Coding:</b> Bilgiyi hem görsel (çizim) hem metin olarak işle.
+                <br><b>4. Spaced Repetition:</b> 1-3-7-21 kuralı. Öğrendiğini bu günlerde tekrar etmezsen %70'ini unutursun.
+            </div>
+        `,
+        NUMERICAL_SECRETS: `
+            <span class="section-title">🔢 Sayısal Master Taktikler</span>
+            <div class="content-block">
+                <b>Matematik:</b> Formül ezberleme, ispatını öğren. İspatını bildiğin şeyi unutmazsın.
+                <br><b>Geometri:</b> Göz kaslarını eğit. Her gün 10 soru çözmek "görme" yeteneğini refleks yapar.
+                <br><b>Fizik:</b> Formüller arasındaki birim analizini yap. Birimleri bilirsen formülü kendin türetirsin.
+            </div>
+        `,
+        PSYCHOLOGY: `
+            <span class="section-title">🧠 Sınav Psikolojisi: Çelik Gibi Sinirler</span>
+            <div class="content-block">
+                <b>1. Dopamin Detoksu:</b> Sabah uyandığında ilk 2 saat ekrana bakma. Beynin odak kapasitesini sosyal medyada tüketme.
+                <br><b>2. Stoacılık:</b> Sınavın zorluğunu kontrol edemezsin, ama senin o soruya vereceğin tepkiyi kontrol edebilirsin.
+                <br><b>3. Glikoz Dengesi:</b> Kan şekeri dalgalanması dikkat dağıtır. Kompleks karbonhidratlara (tam tahıllar) odaklan.
+            </div>
+        `,
+        MOCK_ANALYSIS: `
+            <span class="section-title">📈 Deneme Analizi: Net Fabrikası</span>
+            <div class="content-block">
+                <b>Analiz Defteri:</b> Yanlış yaptığın soruların çözümünü değil, "neden yanlış yaptığının mantığını" yaz.
+                <br><br><b>Üç Renk Tekniği:</b> 
+                <br>🟢 Yeşil: Bilgi eksikliği.
+                <br>🟡 Sarı: Dikkat hatası.
+                <br>🔴 Kırmızı: Süre/Mantık hatası.
+            </div>
+            Haftalık programını bu renklere göre güncelle.
+        `,
+        MISTAKES: `
+            <span class="section-title">🚫 Uzak Durulması Gereken 5 Ölümcül Hata</span>
+            <div class="content-block">
+                1. Çözümlü videoyu izleyip "anladım" demek (Kalemi eline alıp kendin çözmedikçe öğrenmedin).
+                <br>2. Sadece sevdiği derse çalışmak.
+                <br>3. Deneme analizini sonraya bırakmak (Analizsiz deneme, sadece vakit kaybıdır).
+                <br>4. Uyku süresinden kısıp ders çalışmak (Beyin uykuda öğrenir).
+                <br>5. TYT paragraf/problem rutinini aksatmak.
+            </div>
+        `,
+        LIFESTYLE: `
+            <span class="section-title">🍎 Şampiyonların Yaşam Tarzı</span>
+            <div class="content-block">
+                <b>Uyku:</b> Gece 11 ile 03 arası uykuda olmalısın (Melatonin zirvesi).
+                <br><b>Su:</b> Günde en az 2.5 litre su. Dehidrasyon odağı %20 düşürür.
+                <br><b>Hareket:</b> 20 dk yürüyüş beyne giden oksijeni artırır ve BDNF hormonu salgılatır.
+            </div>
+        `
+    };
+
+    function toggleChat() {
+        const app = document.getElementById('chat-app');
+        app.classList.toggle('visible');
+    }
+
+    function quickAsk(txt) {
+        document.getElementById('user-input').value = txt;
+        handleSend();
+    }
+
+    function handleSend() {
+        const input = document.getElementById('user-input');
+        const msg = input.value.trim().toLowerCase();
+        if (!msg) return;
+
+        addMessage(input.value, 'user');
+        input.value = "";
+
+        const typing = document.getElementById('typing-ui');
+        typing.style.display = 'flex';
+
+        setTimeout(() => {
+            typing.style.display = 'none';
+            let response = "";
+
+            if (msg.includes('yol') || msg.includes('maraton') || msg.includes('yks')) {
+                response = MASTER_GUIDES.YKS_MARATHON;
+                } else if (msg.includes('kim yaptı') || msg.includes('yapımcın') || msg.includes('seni kim') || msg.includes('eymen')) {
+    response = "Bu web sitesi ve botun yapımcısı <b>Eymen Açıkgöz</b>'dür.";
+            } else if (msg.includes('teknik') || msg.includes('hafıza') || msg.includes('çalışma') || msg.includes('blurting')) {
+                response = MASTER_GUIDES.BRAIN_HACK;
+            } else if (msg.includes('sayısal') || msg.includes('matematik') || msg.includes('fizik')) {
+                response = MASTER_GUIDES.NUMERICAL_SECRETS;
+            } else if (msg.includes('psikoloji') || msg.includes('motivasyon') || msg.includes('stres') || msg.includes('mental')) {
+                response = MASTER_GUIDES.PSYCHOLOGY;
+            } else if (msg.includes('deneme') || msg.includes('analiz') || msg.includes('net')) {
+                response = MASTER_GUIDES.MOCK_ANALYSIS;
+            } else if (msg.includes('hata') || msg.includes('yanlış') || msg.includes('ölümcül')) {
+                response = MASTER_GUIDES.MISTAKES;
+            } else if (msg.includes('yaşam') || msg.includes('uyku') || msg.includes('beslenme')) {
+                response = MASTER_GUIDES.LIFESTYLE;
+            } else {
+                response = `
+                    Bu konuda sana en kaliteli veriyi sunabilmem için şunları deneyebilirsin:
+                    <br><br><b>Öneri:</b> "Sayısal taktikler", "Blurting tekniği" veya "Deneme analizi nasıl yapılır?" gibi şeyler sorabilirsin.
+                `;
+            }
+
+            addMessage(response, 'bot');
+        }, 1200);
+    }
+
+    function addMessage(html, type) {
+        const flow = document.getElementById('message-flow');
+        const div = document.createElement('div');
+        div.className = `message ${type}`;
+        div.innerHTML = html;
+        flow.appendChild(div);
+        
+        flow.scrollTo({
+            top: flow.scrollHeight,
+            behavior: 'smooth'
+        });
+    }
+</script>
+</script>
+    
+    <nav class="fixed w-full z-50 glass-effect border-b border-slate-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3 cursor-pointer" onclick="showPage('main')">
+                <div class="bg-blue-900 text-white p-2 rounded-lg font-bold">1894</div>
+                <span class="text-xl font-bold text-blue-900 tracking-tight">AFYON LİSESİ</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-widest">
+                <a href="#about" class="hover:text-blue-900 transition">Hakkımızda</a>
+                <a href="#history" class="hover:text-blue-900 transition">Tarihçe</a>
+                <a href="#architecture" class="hover:text-blue-900 transition">Mimari</a>
+                <a href="#alumni" class="hover:text-blue-900 transition">Ünlü Mezunlar</a>
+                <a href="#gallery" class="hover:text-blue-900 transition">Galeri</a>
+            </div>
+            <button onclick="window.open('https://afyonlisesi.meb.k12.tr/', '_blank')" class="bg-blue-900 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-800 transition shadow-lg">
+                Resmi Site
+            </button>
+        </div>
+    </nav>
+    
+    <div id="main-page" class="active-page">
+        
+        <section class="hero-gradient h-screen flex items-center justify-center text-center text-white px-6">
+            <div class="max-w-4xl">
+                <h4 class="text-accent uppercase tracking-[0.3em] font-semibold mb-4">1894 Afyon Lisesi</h4>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">Afyon Lisesi <br>Mekteb-i İdadi-i Mülki</h1>
+                <p class="text-xl md:text-2xl font-light mb-8 italic opacity-90">"130 Yıllık Köklü Bir Eğitim Geleneği"</p>
+                <div class="flex flex-col md:flex-row justify-center gap-4">
+                    <span class="bg-white/20 backdrop-blur-md border border-white/30 px-6 py-3 rounded-full font-medium">Türkiye'nin İlk 100 Tarihi Okulu</span>
+                    <span class="bg-blue-900/40 backdrop-blur-md border border-blue-400/30 px-6 py-3 rounded-full font-medium">Ünlülerin Okulu</span>
+                </div>
+                <div class="mt-12">
+                    <a href="#about" class="animate-bounce inline-block">
+                        <i class="fa-solid fa-chevron-down text-3xl"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <section id="about" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="lg:w-1/2">
+                        <div class="relative">
+                            <img src="https://r.resimlink.com/wL4Fhtk6.jpg" alt="Afyon Lisesi Tarihi Bina" class="rounded-2xl shadow-2xl relative z-10">
+                            <div class="absolute -bottom-6 -right-6 w-full h-full border-4 border-blue-900 rounded-2xl z-0"></div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h2 class="text-4xl font-bold text-blue-900 mb-6">Hakkımızda</h2>
+                        <div class="space-y-4 text-lg text-slate-700 leading-relaxed">
+                            <p>
+                                Afyon Lisesi, Sultan II. Abdülhamid döneminde <strong>Ağustos 1894'te</strong> Karahisar-ı Sahib Mekteb-i İdadi-i Mülki adıyla Afyonkarahisar'da kurulmuştur.
+                            </p>
+                            <p>
+                                Türkiye'nin <strong>ilk 100 tarihi okulu</strong> arasında yer alan kurumumuz, 1923 yılında yapılan İlmiye Encümeni toplantısında "Afyonkarahisar Sultanisi" adını almıştır.
+                            </p>
+                            <p>
+                                2005-2006 eğitim-öğretim yılından itibaren Anadolu Lisesi statüsü kazanan okulumuz, 2014 yılında tarihi eserlerden ve 4 holden oluşan güzel bir <strong>okul müzesine</strong> kavuşmuştur.
+                            </p>
+                        </div>
+                        <button onclick="showPage('history')" class="mt-8 bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all flex items-center group">
+                            Daha Fazla Bilgi
+                            <button onclick="window.location.href='https://ogm.meb.gov.tr/yuz-tarihi-lise/1894-AFYON-LISESI.html'" class="mt-8 bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all flex items-center group">
+    Tarihi 100 lise (İnteraktif Harita)
+</button>
+                            <i class="fa-solid fa-arrow-right ml-3 group-hover:translate-x-2 transition"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="py-20 bg-blue-900 text-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+                    <div>
+                        <div class="text-5xl font-bold mb-2">130+</div>
+                        <div class="text-blue-200 uppercase tracking-widest text-sm">Yıllık Deneyim</div>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-bold mb-2 text-accent">2</div>
+                        <div class="text-blue-200 uppercase tracking-widest text-sm">Cumhurbaşkanı Mezun</div>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-bold mb-2">1894</div>
+                        <div class="text-blue-200 uppercase tracking-widest text-sm">Kuruluş Yılı</div>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-bold mb-2">588</div>
+                        <div class="text-blue-200 uppercase tracking-widest text-sm">Aktif Öğrenci</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <style>
+    
+    .timeline-container {
+        position: relative;
+        max-width: 1200px;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    
+    .timeline-container::before {
+        content: '';
+        position: absolute;
+        width: 4px;
+        background: #1e3a8a; 
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        margin-left: -2px;
+        border-radius: 10px;
+    }
+
+    .timeline-item {
+        padding: 20px 40px;
+        position: relative;
+        background-color: inherit;
+        width: 50%;
+        box-sizing: border-box;
+    }
+
+    
+    .timeline-item::after {
+        content: '';
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        right: -10px;
+        background-color: #fff;
+        border: 4px solid hsl(#1e3a8a);
+        top: 40px;
+        border-radius: 50%;
+        z-index: 1;
+    }
+
+    .left { left: 0; text-align: right; }
+    .right { left: 50%; text-align: left; }
+
+    .right::after { left: -10px; }
+
+    .content {
+        padding: 20px;
+        background: #fff;
+        position: relative;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        border-bottom: 4px solid #1e3a8a;
+        transition: 0.3s;
+    }
+
+    .content:hover { transform: scale(1.02); }
+
+    .year-badge {
+        display: inline-block;
+        background: #1e3a8a;
+        color: #fff;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .content h2 {
+        margin: 10px 0;
+        font-family: 'Cinzel', serif;
+        color: #1a1a1a;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: inherit;
+    }
+
+    
+    @media (max-width: 768px) {
+        .timeline-container::before { left: 31px; }
+        .timeline-item { width: 100%; padding-left: 70px; text-align: left; }
+        .timeline-item::after { left: 21px; }
+        .left { left: 0; }
+        .right { left: 0; }
+        .content h2 { justify-content: flex-start; }
+        /* Başlıkları biraz küçültelim ki kelimeler sığsın */
+    .content h2 { 
+        font-size: 1.1rem; 
+        gap: 8px;
+    }
+
+    /* Mobilde üzerine gelince büyüme efektini kapatalım */
+    .content:hover { 
+        transform: none; 
+    }
+
+    /* Yıl etiketini mobilde biraz daha zarif yapalım */
+    .year-badge {
+        font-size: 0.9rem;
+        padding: 4px 12px;
+    }
+    /* Noktaların dikey konumunu yıl etiketine göre tam ortalayalım */
+    .timeline-item::after {
+        top: 22px;
+    }
+
+    /* Kutunun altındaki kalın çizgiyi sola alıp daha modern bir hava katalım */
+    .content {
+        border-bottom: none;          /* Alt çizgiyi kaldır */
+        border-left: 4px solid #1e3a8a; /* Sol tarafa mavi çizgi ekle */
+        box-shadow: 0 2px 15px rgba(0,0,0,0.05); /* Gölgeyi mobilde yumuşat */
+    }
+    }
+</style>
+
+<div class="timeline-container">
+    
+    
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1894</span>
+            <h2>Kuruluş: İdadi Dönemi <i data-lucide="landmark"></i></h2>
+            <p>
+                Afyonkarahisar'ın eğitim tarihindeki en büyük adımı olan okul, Sultan II. Abdülhamid döneminde "Karahisar-ı Sahip Mekteb-i İdadi-i Mülki" adıyla eğitim hayatına başladı.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">1898</span>
+            <h2><i data-lucide="building"></i> Mimari İhtişam</h2>
+            <p>
+                Bugün simgeleşen tarihi taş binanın inşaatı tamamlandı. Kesme taş işçiliği ve devasa pencereleriyle Anadolu'daki Osmanlı eğitim yapılarının en güzel örneklerinden biri oldu.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1905</span>
+            <h2>Sultani Derecesi <i data-lucide="award"></i></h2>
+            <p>
+                Başarıları sonucunda statüsü yükseltilerek 7 yıllık "Sultani" seviyesine getirildi. Bu dönemde İç Anadolu ve Ege'nin çekim merkezi haline geldi.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">1914 - 1918</span>
+            <h2><i data-lucide="shield-off"></i> Savaş ve Fedakarlık</h2>
+            <p>
+                Birinci Dünya Savaşı'nda okulun pek çok öğrencisi ve öğretmeni vatan savunması için cepheye gitti; bu sıralar kahramanlık destanlarına tanıklık etti.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1921 - 1922</span>
+            <h2>İşgal ve Karargah <i data-lucide="cross"></i></h2>
+            <p>
+                Yunan işgali sırasında bina askeri karargah ve hastane olarak kullanıldı. Zorlu işgal yıllarında eğitim askıya alınsa da okulun ruhu asla sönmedi.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">1923</span>
+            <h2><i data-lucide="flag"></i> Cumhuriyet Işığı</h2>
+            <p>
+                Cumhuriyet'in ilanıyla birlikte modern ve laik eğitimin Afyon'daki kalesi oldu. Yeni müfredat ve karma eğitim hazırlıkları bu binada şekillendi.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1931</span>
+            <h2>Atatürk'ün İzinde <i data-lucide="user-check"></i></h2>
+            <p>
+                2 Mart 1931'de Gazi Mustafa Kemal Atatürk okulu ziyaret ederek tarihi kütüphanede incelemelerde bulundu ve öğrencilerle bir araya geldi.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">1933</span>
+            <h2><i data-lucide="book-open"></i> "Afyon Lisesi"</h2>
+            <p>
+                Okul resmen günümüzdeki "Afyon Lisesi" adını aldı. Bu isim, disiplin ve başarıyla özdeşleşerek ulusal bir marka haline geldi.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1950 - 1980</span>
+            <h2>Gurur Tablosu <i data-lucide="graduation-cap"></i></h2>
+            <p>
+                Süleyman Demirel ve Ahmet Necdet Sezer gibi devlet adamlarını yetiştirerek "Cumhurbaşkanları Çıkaran Lise" unvanını kazandı.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">Günümüz</span>
+            <h2><i data-lucide="history"></i> Asırlık Çınar</h2>
+            <p>
+                130 yılı aşkın köklü geçmişiyle Afyon Lisesi, modern eğitimin ve tarihi mirasın buluşma noktası olmaya devam ediyor.
+            </p>
+        </div>
+    </div>
+
+</div>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <div class="inline-block px-4 py-1 bg-blue-100 text-blue-900 rounded-full text-sm font-semibold mb-4">
+                    Tarihi Miras
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">Youtube Tanıtım Videosu</h2>
+                <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                    Okulumuzun tarihi artık elinizin altında tek tıkla videoyu izleyebilirsiniz.
+                </p>
+                <a href="https://youtu.be/PuUuaqBWn7k?si=9pZgVdT-UQTCdliB" class="bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all inline-flex items-center group">
+                    Mimal'i Keşfet
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                </a>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg max-w-[400px] mx-auto">
+    <img src="https://r.resimlink.com/T6fo9EcM.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+        <h5 class="font-bold text-xl">Tanıtım</h5>
+        <p class="text-sm opacity-80">...</p>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <div class="inline-block px-4 py-1 bg-blue-100 text-blue-900 rounded-full text-sm font-semibold mb-4">
+                    Ders...
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">Ders Programları</h2>
+                <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                    Ders Programları
+                </p>
+                <a href="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/dosyalar/2025_11/30134540_sinifprogramlari.pdf" class="bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all inline-flex items-center group">
+                    Programları incele
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                </a>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg max-w-[190px] mx-auto">
+    <img src="https://r.resimlink.com/Mf4YPDL.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+        <h5 class="font-bold text-xl">Ders Programları</h5>
+        <p class="text-sm opacity-80">...</p>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <div class="inline-block px-4 py-1 bg-blue-100 text-blue-900 rounded-full text-sm font-semibold mb-4">
+                    Görüşme Saatleri...
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">Veli- Öğretmen Görüşme Saatleri</h2>
+                <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                    Veli- Öğretmen Görüşme Saatleri
+                </p>
+                <a href="https://afyonlisesi.meb.k12.tr/icerikler/veliogretmengorusmesaatleri_16596300.html" class="bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all inline-flex items-center group">
+                   Görüşme Saatleri incele
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                </a>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg max-w-[190px] mx-auto">
+    <img src="https://r.resimlink.com/Mf4YPDL.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+        <h5 class="font-bold text-xl">Görüşme Saatleri</h5>
+        <p class="text-sm opacity-80">...</p>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <div class="inline-block px-4 py-1 bg-blue-100 text-blue-900 rounded-full text-sm font-semibold mb-4">
+                    Marşımız...
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">Afyon Lisesi Marşı</h2>
+                <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                    Okulumuzun Marşı.
+                </p>
+                <a href="https://www.youtube.com/watch?v=JL2BXdkUFy0" class="bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all inline-flex items-center group">
+                    Marşı dinle
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                </a>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg max-w-[200px] mx-auto">
+    <img src="https://r.resimlink.com/PJuaD3f05eHK.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+        <h5 class="font-bold text-xl">Marş</h5>
+        <p class="text-sm opacity-80">...</p>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <div class="inline-block px-4 py-1 bg-blue-100 text-blue-900 rounded-full text-sm font-semibold mb-4">
+                    Oyun 📽
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">Tiyatro Gösterimiz</h2>
+                <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                    Tiyatro 📽
+                </p>
+                <a href="https://www.youtube.com/watch?v=deiLCcOZ4qI" class="bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all inline-flex items-center group">
+                    Tiyatroyu izle 
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                </a>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg max-w-[190px] mx-auto">
+    <img src="https://r.resimlink.com/jaryD.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+        <h5 class="font-bold text-xl">3-2-1 Kayıt</h5>
+        <p class="text-sm opacity-80">...</p>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold text-gray-900">Başarı Duvarımız 🏆</h2>
+            <p class="text-gray-500 mt-4 text-lg">Spor ve akademik alanlarda zirveye adını yazdıranlar.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-yellow-100 flex items-center justify-center rounded-lg mb-6">🏆</div>
+                <h3 class="text-xl font-bold mb-3">Akademik Başarılar</h3>
+                <p class="text-gray-600 mb-6">Olimpiyat dereceleri ve proje yarışmalarında elde edilen ulusal başarılar.</p>
+                <a href="https://afyonlisesi.meb.k12.tr/icerikler/2024-yks-gurur-tablomuz_15349089.html" class="text-blue-900 font-bold hover:underline">Detayları Gör →</a>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-blue-100 flex items-center justify-center rounded-lg mb-6">🧑‍💼</div>
+                <h3 class="text-xl font-bold mb-3">Müdürlerimiz</h3>
+                <p class="text-gray-600 mb-6"> Okulumuzun yönetimini başarıyla sağlayan müdürlerimiz. </p>
+                <a href="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/fotograf_galerisi_1162017.html" class="text-blue-900 font-bold hover:underline"> Müdürlerimizi tanı →</a>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-green-100 flex items-center justify-center rounded-lg mb-6">🎓</div>
+                <h3 class="text-xl font-bold mb-3">Mezun Başarıları</h3>
+                <p class="text-gray-600 mb-6">Dünyanın dört bir yanındaki seçkin üniversitelere yerleşen mezunlarımız.</p>
+                <a href="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/dosyalar/2021_10/05214647_Afyon-lisesi-Unluleri-donusturuldu.pdf" class="text-blue-900 font-bold hover:underline">Mezun Listesi →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="py-16 bg-blue-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+        <div class="mb-8 md:mb-0">
+            <h2 class="text-3xl font-bold mb-4">Eğitim Kadrosu & İdari</h2>
+            <p class="text-blue-100 max-w-xl">
+                Uzman öğretmen kadromuz ve vizyoner yönetim anlayışımızla, öğrencilerimizi sadece sınava değil hayata hazırlıyoruz.
+            </p>
+        </div>
+        <a href="https://afyonlisesi.meb.k12.tr/tema/teskilat.php" class="bg-white text-blue-900 px-10 py-4 rounded-xl font-bold hover:bg-gray-100 transition-all shadow-lg">
+            Yönetim & Kadro
+        </a>
+    </div>
+</section>
+
+<section class="py-16 bg-blue-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+        <div class="mb-8 md:mb-0">
+            <h2 class="text-3xl font-bold mb-4">Haberler</h2>
+            <p class="text-blue-100 max-w-xl">
+                Okulumuzdaki haberlere yeni gündemlerle takip edin.
+            </p>
+        </div>
+        <a href="https://afyonlisesi.meb.k12.tr/icerikler/icerikler/listele_9051_Haberler" class="bg-white text-blue-900 px-10 py-4 rounded-xl font-bold hover:bg-gray-100 transition-all shadow-lg">
+            Haberler...
+        </a>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 bg-gray-50 p-8 rounded-3xl">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">İletişim & Lokasyon</h2>
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-start">
+                        <span class="font-bold text-blue-900 w-24">Adres:</span>
+                        <span class="text-gray-600"> Dumlupınar Mh, Ordu Bulvarı cad, 03200 Afyonkarahisar Merkez/Afyonkarahisar, Türkiye</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="font-bold text-blue-900 w-24">Telefon:</span>
+                        <span class="text-gray-600">+90 (0272) 213 87 71
+</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="font-bold text-blue-900 w-24">E-Posta:</span>
+                        <span class="text-gray-600">https://afyonlisesi.meb.k12.tr/</span>
+                    </div>
+                </div>
+                <a href="https://eposta.meb.gov.tr/login" class="inline-block border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+                    MEB İletişim Formunu Aç
+                </a>
+                <a href="https://www.google.com/maps/place/38%C2%B045'27.5%22N+30%C2%B032'27.0%22E/@38.757634,30.540836,19z/data=!4m4!3m3!8m2!3d38.7576335!4d30.5408361?hl=tr-TR&entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" class="inline-block border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+                    Konumunu Gör
+                </a>
+                <a href="https://e-okul.meb.gov.tr/" class="inline-block translate-y-[4px] border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+    E-okul
+</a>
+<a href="https://afyonlisesi.meb.k12.tr/tema/eposta/eposta_gonder.php?CHK=300771264261259258256261271316308305253314256257253323321289276290280274284273284274283&KeepThis=true&width=50&height=75&TB_iframe=true" class="inline-block translate-y-[4px] border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+    E-posta Gönder
+</a>
+<a href="https://afyonlisesi.meb.k12.tr/tema/veli_randevu_edevlet.php" class="inline-block translate-y-[4px] border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+   Okuldan Randevu Al
+</a>
+        </div>
+    </div>
+</section>
+<style>
+        /* Okul renklerine uygun özel bir mavi tonu */
+        :root {
+            --school-blue: #1e3a8a; 
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-800">
+
+        <!-- İletişim Başlık Alanı -->
+        <section class="bg-blue-900 text-white py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Bize Ulaşın</h1>
+                <p class="mt-4 text-lg text-blue-100 max-w-2xl mx-auto">
+                    Okulumuz, kayıt süreçleri veya eğitim programlarımız hakkında bilgi almak için aşağıdaki formu doldurarak bize mesaj bırakabilirsiniz.
+                </p>
+            </div>
+        </section>
+
+        <!-- İletişim Formu ve Bilgileri Bölümü -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                
+                <!-- Sol Taraf: İletişim Bilgileri -->
+                <div class="lg:col-span-1 bg-white rounded-2xl shadow-lg p-8 h-fit border border-slate-100">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-6">İletişim Bilgileri</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 p-3 rounded-lg text-blue-900">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-slate-900">Adres</h4>
+                                <p class="mt-1 text-slate-600">Dumlupınar Mh, Ordu Bulvarı cad, 03200 Afyonkarahisar Merkez/Afyonkarahisar, Türkiye</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 p-3 rounded-lg text-blue-900">
+                                <i data-lucide="phone" class="w-6 h-6"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-slate-900">Telefon</h4>
+                                <p class="mt-1 text-slate-600">+90 (0272) 213 87 71</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 bg-blue-100 p-3 rounded-lg text-blue-900">
+                                <i data-lucide="mail" class="w-6 h-6"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-slate-900">E-posta</h4>
+                                <p class="mt-1 text-slate-600">
+https://afyonlisesi.meb.k12.tr/</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sağ Taraf: Mesaj Bırakma Formu -->
+                <div class="lg:col-span-2 bg-white rounded-2xl shadow-lg p-8 border border-slate-100">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-6">Mesaj Bırakın</h3>
+                    
+                    <!-- 
+                        ÖNEMLİ NOT: 
+                        Formun çalışması için action="" kısmına Formspree gibi bir servisten aldığınız URL'yi girmelisiniz.
+                        Örnek: action="https://formspree.io/f/sizin_kodunuz"
+                    -->
+                    <form id="contactForm" action="https://formspree.io/f/xbdzyodd" method="POST" class="space-y-6">
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Ad Soyad -->
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-slate-700">Adınız Soyadınız <span class="text-red-500">*</span></label>
+                                <input type="text" name="name" id="name" required
+                                    class="mt-1 block w-full rounded-md border-slate-300 shadow-sm border p-3 focus:border-blue-500 focus:ring-blue-500 transition-colors"
+                                    placeholder="Örn: Ahmet Yılmaz">
+                            </div>
+
+                            <!-- E-posta -->
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-slate-700">E-posta Adresiniz <span class="text-red-500">*</span></label>
+                                <input type="email" name="email" id="email" required
+                                    class="mt-1 block w-full rounded-md border-slate-300 shadow-sm border p-3 focus:border-blue-500 focus:ring-blue-500 transition-colors"
+                                    placeholder="Örn: ahmet@email.com">
+                            </div>
+                        </div>
+
+                        <!-- Veli / Öğrenci Durumu (Okullar için faydalı bir alan) -->
+                        <div>
+                            <label for="role" class="block text-sm font-medium text-slate-700">Yakınlık Dereceniz</label>
+                            <select id="role" name="role" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm border p-3 focus:border-blue-500 focus:ring-blue-500 bg-white">
+                                <option value="veli">Veli / Velisi Olacağım</option>
+                                <option value="ogrenci">Öğrenci</option>
+                                <option value="mezun">Mezun</option>
+                                <option value="diger">Diğer</option>
+                            </select>
+                        </div>
+                          <!-- Veli / Öğrenci Durumu (Okullar için faydalı bir alan) -->
+                        <div>
+                            <label for="role" class="block text-sm font-medium text-slate-700">Sınıf Dereceniz</label>
+                            <select id="role" name="role" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm border p-3 focus:border-blue-500 focus:ring-blue-500 bg-white">
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                            </select>
+                        </div>
+                          <!-- Veli / Öğrenci Durumu (Okullar için faydalı bir alan) -->
+                        <div>
+                            <label for="role" class="block text-sm font-medium text-slate-700">Şubeniz</label>
+                            <select id="role" name="role" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm border p-3 focus:border-blue-500 focus:ring-blue-500 bg-white">
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="D">D</option>
+                                <option value="E">E</option>
+                            </select>
+                        </div>
+
+                        <!-- Konu -->
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-slate-700">Mesajın Konusu <span class="text-red-500">*</span></label>
+                            <input type="text" name="subject" id="subject" required
+                                class="mt-1 block w-full rounded-md border-slate-300 shadow-sm border p-3 focus:border-blue-500 focus:ring-blue-500 transition-colors"
+                                placeholder="Örn: 2026-2027 Kayıt Süreci Hakkında">
+                        </div>
+
+                        <!-- Mesaj -->
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-slate-700">Mesajınız <span class="text-red-500">*</span></label>
+                            <textarea id="message" name="message" rows="5" required
+                                class="mt-1 block w-full rounded-md border-slate-300 shadow-sm border p-3 focus:border-blue-500 focus:ring-blue-500 transition-colors resize-none"
+                                placeholder="Mesajınızı buraya yazabilirsiniz..."></textarea>
+                        </div>
+
+                        <!-- Gönder Butonu -->
+                        <div>
+                            <button type="submit" id="submitBtn"
+                                class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-md shadow-sm text-base font-medium text-white bg-blue-900 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-all duration-200">
+                                <i data-lucide="send" class="w-5 h-5 mr-2"></i>
+                                Mesajı Gönder
+                            </button>
+                        </div>
+
+                        <!-- Başarı Mesajı (Gizli) -->
+                        <div id="successMessage" class="hidden bg-green-50 text-green-800 rounded-md p-4 flex items-center mt-4">
+                            <i data-lucide="check-circle" class="w-6 h-6 mr-3 text-green-500"></i>
+                            <div>
+                                <h4 class="font-bold">Teşekkürler!</h4>
+                                <p class="text-sm">Mesajınız başarıyla okulumuza iletildi. En kısa sürede size geri dönüş yapacağız.</p>
+                            </div>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- JavaScript İşlemleri -->
+    <script>
+        // İkonları başlat
+        lucide.createIcons();
+
+        const form = document.getElementById('contactForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMessage = document.getElementById('successMessage');
+
+        // Form gönderilme olayını yakala
+        form.addEventListener('submit', function(e) {
+            // DİKKAT: Gerçek bir Formspree linki eklediğinizde aşağıdaki 'e.preventDefault()' satırını SİLİN veya YORUM SATIRI yapın.
+            // Şu an sadece görsel olarak çalışmasını simüle etmek için durduruyoruz.
+
+            const originalBtnText = submitBtn.innerHTML;
+            
+            // Yükleniyor durumu
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-white inline" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> Gönderiliyor...';
+            submitBtn.classList.add('opacity-75', 'cursor-not-allowed');
+
+            // 1.5 saniyelik bir simülasyon (Gerçek kullanımda bu kısım otomatik Formspree'ye gider)
+            setTimeout(() => {
+                // Formu temizle
+                form.reset();
+                
+                // Başarı mesajını göster
+                successMessage.classList.remove('hidden');
+                
+                // Butonu eski haline getir
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnText;
+                submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+                lucide.createIcons(); // İkonu tekrar oluştur
+
+                // 5 saniye sonra başarı mesajını gizle
+                setTimeout(() => {
+                    successMessage.classList.add('hidden');
+                }, 5000);
+
+            }, 1500);
+        });
+    </script>
+
+<style>
+    
+    :root {
+        --fb-blue: #1e3a8a;          /* Facebook Mavisi */
+        --fb-dark: #0d1e38;          /* Koyu Ton */
+        --fb-bg: #f0f2f5;            /* Arka Plan */
+        --glass-white: rgba(255, 255, 255, 0.95);
+        --text-primary: #050505;
+        --text-secondary: #65676b;
+        --success: #36a420;
+        --warning: #f5c344;
+        --danger: #fa3e3e;
+        --radius: 16px;
+        --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+        --shadow-md: 0 8px 30px rgba(0,0,0,0.12);
+        --font-main: 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    body.large-font { font-size: 110% !important; }
+
+    
+    .afyon-wrapper {
+        font-family: var(--font-main);
+        background: var(--fb-bg);
+        color: var(--text-primary);
+        padding-bottom: 50px;
+    }
+
+    
+    .top-info-bar {
+        background: linear-gradient(90deg, var(--fb-blue) 0%, #1e3a8a 100%);
+        color: white;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.9rem;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    .greeting-text { font-weight: 600; display: flex; align-items: center; gap: 8px; }
+    
+    
+    .main-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 20px;
+        max-width: 1250px;
+        margin: 25px auto;
+        padding: 0 20px;
+    }
+
+    
+    .pro-card {
+        background: var(--glass-white);
+        border-radius: var(--radius);
+        padding: 20px;
+        box-shadow: var(--shadow-sm);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 1px solid rgba(0,0,0,0.05);
+        display: flex;
+        flex-direction: column;
+    }
+    .pro-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    
+    .card-head {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--fb-blue);
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-bottom: 2px solid rgba(0,0,0,0.05);
+        padding-bottom: 10px;
+    }
+
+    
+    
+.col-6 { 
+    width: calc(60% - 20px); 
+}
+
+.col-3 { 
+    width: calc(35% - 20px); 
+}
+
+.col-12 { 
+    width: 100%; 
+}
+
+
+.main-grid {
+    display: flex !important; 
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+    @media (max-width: 900px) { .col-3, .col-4, .col-6, .col-8 { grid-column: span 12; } }
+
+    
+
+    
+    .countdown-box { display: flex; justify-content: space-between; text-align: center; gap: 5px; }
+    .cd-item { background: var(--fb-bg); padding: 10px 5px; border-radius: 8px; flex: 1; }
+    .cd-num { font-size: 1.5rem; font-weight: 800; color: var(--fb-blue); display: block; }
+    .cd-label { font-size: 0.7rem; text-transform: uppercase; color: var(--text-secondary); }
+
+    
+    .tab-nav { display: flex; gap: 10px; margin-bottom: 15px; }
+    .tab-btn {
+        flex: 1; padding: 10px; border: none; background: var(--fb-bg); 
+        border-radius: 8px; cursor: pointer; font-weight: 600; color: var(--text-secondary);
+        transition: 0.3s;
+    }
+    .tab-btn.active { background: var(--fb-blue); color: white; }
+    .tab-content { display: none; animation: fadeIn 0.3s; }
+    .tab-content.active { display: block; }
+    .notice-list li {
+        padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.05); 
+        font-size: 0.95rem; display: flex; align-items: start; gap: 10px;
+    }
+    .notice-list li::before { content: '📌'; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+    
+    .quote-box {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        text-align: center;
+        justify-content: center;
+    }
+    .quote-text { font-size: 1.2rem; font-style: italic; margin-bottom: 10px; line-height: 1.4; }
+    .quote-author { font-size: 0.9rem; opacity: 0.8; }
+
+    
+    .menu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .menu-item {
+        background: var(--fb-bg); padding: 15px; border-radius: 10px;
+        text-align: center; text-decoration: none; color: var(--text-primary);
+        font-weight: 600; transition: 0.2s; display: flex; flex-direction: column; align-items: center; gap: 5px;
+    }
+    .menu-item:hover { background: var(--fb-blue); color: white; }
+    .menu-icon { font-size: 1.5rem; }
+
+    
+    .student-card { text-align: center; align-items: center; }
+    .student-img {
+        width: 80px; height: 80px; border-radius: 50%; object-fit: cover;
+        border: 3px solid var(--fb-blue); margin-bottom: 10px;
+    }
+    .badge { background: var(--warning); color: #000; padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; margin-bottom: 5px; }
+
+    
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+    .gallery-item {
+        position: relative; height: 100px; border-radius: 8px; overflow: hidden; cursor: pointer;
+        background-color: #ddd; background-size: cover; background-position: center;
+    }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-overlay {
+        position: absolute; inset: 0; background: rgba(0,0,0,0.5); 
+        display: flex; align-items: center; justify-content: center; color: white;
+        opacity: 0; transition: 0.3s; font-size: 1.5rem;
+    }
+
+    
+    .fab-btn {
+        position: fixed; bottom: 30px; right: 30px;
+        width: 60px; height: 60px; background: var(--fb-blue); color: white;
+        border-radius: 50%; display: flex; align-items: center; justify-content: center;
+        font-size: 24px; cursor: pointer; box-shadow: 0 5px 15px rgba(24, 119, 242, 0.4);
+        z-index: 9999; border: none; transition: transform 0.3s;
+    }
+    .fab-btn:hover { transform: scale(1.1) rotate(90deg); }
+    
+    .sidebar {
+        position: fixed; top: 0; right: -320px; width: 300px; height: 100%;
+        background: var(--glass-white); backdrop-filter: blur(10px);
+        box-shadow: -5px 0 30px rgba(0,0,0,0.2); z-index: 10000;
+        transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); padding: 25px;
+        overflow-y: auto;
+    }
+    .sidebar.open { right: 0; }
+    .sidebar-header { display: flex; justify-content: space-between; margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 15px; }
+    .tool-btn {
+        width: 100%; padding: 12px; margin-bottom: 10px; border: none;
+        border-radius: 8px; background: var(--fb-bg); color: var(--text-primary);
+        cursor: pointer; text-align: left; display: flex; align-items: center; gap: 10px; font-weight: 600;
+    }
+    .tool-btn:hover { background: #e4e6eb; }
+.main-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center; 
+    align-items: flex-start;
+}
+.col-6 { 
+    width: calc(66% - 20px); 
+    min-width: 300px; 
+}
+
+.col-3 { 
+    width: calc(33% - 20px); 
+    min-width: 250px;
+}
+
+.col-12 { 
+    width: 100%; 
+}
+@media (max-width: 768px) {
+    .col-6, .col-3, .col-12 {
+        width: 100% !important;
+    }
+    
+    .top-info-bar {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+
+<div class="afyon-wrapper">
+
+    
+    <div class="top-info-bar">
+        <div class="greeting-text" id="greetingArea">
+            👋 Hoş Geldiniz, Misafir
+        </div>
+        <div style="font-family: monospace;">
+            <span id="clockArea">00:00</span>
+        </div>
+    </div>
+    
+
+    
+    <div class="main-grid">
+
+        
+<div class="pro-card col-12" style="margin-top: 20px; font-family: sans-serif;">
+    <div style="font-size:1rem; border:none; margin-bottom:10px; font-weight: bold; color: #333;">☁️ Hava Durumu</div>
+    <div style="display:flex; align-items:center; gap:10px; background:#f0f2f5; padding:10px; border-radius:8px;">
+        <span id="w-icon" style="font-size:2rem;">⏳</span>
+        <div>
+            <div id="w-temp" style="font-weight:bold;">--°C</div>
+            <div id="w-desc" style="font-size:0.8rem; color:#65676b;">Yükleniyor...</div>
+        </div>
+    </div>
+</div>
+
+<script>
+    async function getLiveWeather() {
+        // Afyonkarahisar Koordinatları: 38.7507, 30.5567
+        const url = "https://api.open-meteo.com/v1/forecast?latitude=38.7507&longitude=30.5567&current=temperature_2m,weather_code";
+        
+        try {
+            const response = await fetch(url);
+            const data = await response.json();
+            
+            const temp = Math.round(data.current.temperature_2m);
+            const code = data.current.weather_code;
+            
+            // WMO Weather interpretation codes (https://open-meteo.com/en/docs)
+            let desc = "Açık";
+            let icon = "☀️";
+
+            if (code >= 1 && code <= 3) {
+                desc = "Parçalı Bulutlu";
+                icon = "⛅";
+            } else if (code >= 45 && code <= 48) {
+                desc = "Sisli";
+                icon = "🌫️";
+            } else if (code >= 51 && code <= 67) {
+                desc = "Yağmurlu";
+                icon = "🌧️";
+            } else if (code >= 71 && code <= 77) {
+                desc = "Karlı";
+                icon = "❄️";
+            } else if (code >= 80 && code <= 99) {
+                desc = "Sağanak Yağış";
+                icon = "⛈️";
+            } else if (code >= 4) {
+                desc = "Bulutlu";
+                icon = "☁️";
+            }
+
+            
+            document.getElementById('w-temp').innerText = `${temp}°C`;
+            document.getElementById('w-desc').innerText = desc;
+            document.getElementById('w-icon').innerText = icon;
+
+        } catch (e) {
+            document.getElementById('w-desc').innerText = "Veri alınamadı";
+            console.error("Hava durumu hatası:", e);
+        }
+    }
+
+    
+    getLiveWeather();
+    // 15 dakikada bir güncelle
+    setInterval(getLiveWeather, 900000);
+</script>
+
+
+        
+        <div class="pro-card col-6">
+            <div class="tab-nav">
+                <button class="tab-btn active" onclick="openTab(event, 'Duyurular')">📢 Duyurular</button>
+                <button class="tab-btn" onclick="openTab(event, 'Projeler')">🚀 Projeler</button>
+            </div>
+
+            <div id="Duyurular" class="tab-content active">
+                <ul class="notice-list" style="list-style:none; padding:0;">
+                    <li>Sayın Veliler, toplantı saatimiz 13:30'a alınmıştır.</li>
+                    <li>Destekleme ve Yetiştirme Kursları başvuruları başladı.</li>
+                    <li>Kütüphane tadilat nedeniyle 2 gün kapalıdır.</li>
+                    <li><span style="color:red; font-weight:bold;">ACİL:</span> Kan bağışı kampanyası yarın okul bahçesinde.</li>
+                </ul>
+            </div>
+            <div id="Projeler" class="tab-content">
+                <div style="background:#e8f0fe; color:#1967d2; padding:10px; border-radius:8px; margin-bottom:5px;">
+                    <strong>TUBİTAK 4006</strong> <br> <small>Bilim fuarı hazırlıklarımız tüm hızıyla sürüyor.</small>
+                </div>
+                <div style="background:#fce8e6; color:#c5221f; padding:10px; border-radius:8px;">
+                    <strong>eTwinning: Doğa Dostu Okul</strong> <br> <small>Avrupa ortaklı projemiz onaylandı.</small>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-3" style="display:flex; flex-direction:column; gap:20px;">
+            
+            <div class="pro-card">
+                <div class="card-head">⏳ YKS 2026</div>
+                <div class="countdown-box" id="countdown">
+                    <div class="cd-item"><span class="cd-num" id="d">00</span><span class="cd-label">GÜN</span></div>
+                    <div class="cd-item"><span class="cd-num" id="h">00</span><span class="cd-label">SA</span></div>
+                    <div class="cd-item"><span class="cd-num" id="m">00</span><span class="cd-label">DK</span></div>
+                    <div class="cd-item"><span class="cd-num" id="s">00</span><span class="cd-label">SN</span></div>
+                </div>
+            </div>
+
+            
+            <div class="pro-card student-card">
+                <div class="badge">Afyon Lisesi</div>
+                <img src="https://ui-avatars.com/api/?name=ℼ&background=random" class="student-img" alt="Öğrenci">
+                <div style="font-weight:bold; font-size:1.1rem;">Mimal</div>
+                <div style="font-size:0.85rem; color:var(--text-secondary);">𝒦.𝒜𝓉𝒶𝓉𝓊̈𝓇𝓀</div>
+                <div style="font-size:0.8rem; margin-top:5px;"><i></i></div>
+            </div>
+        </div>
+
+        
+        <div class="pro-card col-12 quote-box">
+            <div class="quote-text" id="quoteDisplay">"Eğitim, dünyayı değiştirmek için kullanabileceğiniz en güçlü silahtır."</div>
+            <div class="quote-author" id="authorDisplay">- Nelson Mandela</div>
+        </div>
+    </div> 
+</div>
+<script>
+    
+    function updateClock() {
+        const now = new Date();
+        document.getElementById('clockArea').innerText = now.toLocaleTimeString('tr-TR', {hour: '2-digit', minute:'2-digit'});
+        
+        const hour = now.getHours();
+        let greeting = "İyi Günler";
+        if(hour < 12) greeting = "Günaydın";
+        else if(hour > 18) greeting = "İyi Akşamlar";
+        
+        document.getElementById('greetingArea').innerText = `👋 ${greeting}, Genç Arkadaşım`;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    
+    window.openTab = function(evt, tabName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) {
+            tabcontent[i].classList.remove("active");
+        }
+        tablinks = document.getElementsByClassName("tab-btn");
+        for (i = 0; i < tablinks.length; i++) {
+            tablinks[i].classList.remove("active");
+        }
+        document.getElementById(tabName).classList.add("active");
+        evt.currentTarget.classList.add("active");
+    }
+
+    
+    const quotes = [
+        { text: "Bir okul, bir hapishane kapatır.", author: "Victor Hugo" },
+        { text: "En büyük savaş, cahilliğe karşı yapılan savaştır.", author: "Mustafa Kemal Atatürk" },
+        { text: "Kökleri acı, meyveleri tatlı olan tek şey eğitimdir.", author: "Aristoteles" },
+        { text: "Başarı, hazırlık ve fırsatın buluştuğu yerdir.", author: "Bobby Unser" }
+    ];
+    const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+    document.getElementById('quoteDisplay').innerText = `"${randomQuote.text}"`;
+    document.getElementById('authorDisplay').innerText = `- ${randomQuote.author}`;
+
+    
+    const examDate = new Date("June 20, 2026 10:15:00").getTime();
+    
+    setInterval(function() {
+        const now = new Date().getTime();
+        const distance = examDate - now;
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        document.getElementById("d").innerText = days;
+        document.getElementById("h").innerText = hours;
+        document.getElementById("m").innerText = minutes;
+        document.getElementById("s").innerText = seconds;
+    }, 1000);
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen bg-slate-50 p-4">
+
+    
+    <div class="w-full max-w-3xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden border border-slate-200">
+        
+        
+        <div class="bg-blue-900 text-white p-6">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+                <div>
+                    <h2 class="text-2xl font-bold flex items-center gap-2">
+                        <i data-lucide="calendar" class="h-6 w-6 text-blue-200"></i>
+                        Günlük Nöbet Çizelgesi
+                    </h2>
+                    <p class="text-blue-100 mt-1 opacity-90">Afyon Lisesi</p>
+                </div>
+                <div class="text-right bg-blue-800 bg-opacity-40 px-4 py-2 rounded-lg backdrop-blur-sm">
+                    <p class="font-medium text-sm text-blue-100">Bugünün Tarihi</p>
+                    <p id="current-date" class="text-lg font-semibold">...</p>
+                </div>
+            </div>
+        </div>
+
+        
+        <div id="content-area" class="p-6">
+            
+        </div>
+
+        <div class="bg-slate-100 p-4 border-t border-slate-200 text-center">
+            <p class="text-xs text-slate-500 flex items-center justify-center gap-1">
+                <i data-lucide="clock" class="h-3 w-3"></i>
+                Otomatik olarak güncellenir • 01/12/2025 Tarihli Çizelge Esas Alınmıştır.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const locations = [
+            "1. KAT ANA BİNA", "2. KAT ANA BİNA", "BAHÇE ANA BİNA", "KANTİN ANA BİNA",
+            "1. KAT EK BİNA", "2. KAT EK BİNA", "ARKA BAHÇE EK BİNA", "ÖN BAHÇE EK BİNA"
+        ];
+
+        const schedule = {
+            "Pazartesi": ["E.ERÇOLAK", "A.OKUMUŞ", "F.ÖZTÜRK", "G.GÜVEN", "S.VARHAN", "M.DAVRAS", "E.ORAL", "F.TURA"],
+            "Salı": ["K.GÜR", "G.YAZGI", "M.YAVUZ", "O.YAŞAR", "Z.EROL", "T.AKAR", "Z.COŞKUN", "-"],
+            "Çarşamba": ["C.ERÇOLAK", "N.OLGUN", "I.DENK", "S.BAYRAM", "N.GÜNDÜZ", "A.YURDUNUSEVER", "S.ADA TURAN", "-"],
+            "Perşembe": ["P.YANIK", "H.SAĞLAM", "O.SUNAR", "Z.EKŞİ", "N.MİLLİK", "K.YILMAZ", "M.TAKTAK", "-"],
+            "Cuma": ["M.ALTUNKAYA", "E.ÖZKAN", "I.KAYIHAN", "H. YALINKILINÇ", "H.BAKAY", "G.AKMAN", "H.KALA", "Y.YILDIZ"]
+        };
+
+        function initWidget() {
+            const today = new Date();
+            const days = ["Pazar", "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi"];
+            let dayName = days[today.getDay()];
+
+            const formattedDate = new Intl.DateTimeFormat('tr-TR', {
+                day: 'numeric', month: 'long', year: 'numeric', weekday: 'long'
+            }).format(today);
+            document.getElementById('current-date').textContent = formattedDate;
+
+            const contentArea = document.getElementById('content-area');
+            const isWeekend = (dayName === "Cumartesi" || dayName === "Pazar");
+
+            if (isWeekend) {
+                contentArea.innerHTML = `
+                    <div class="text-center py-12 bg-slate-50 rounded-lg border-2 border-dashed border-slate-200">
+                        <i data-lucide="info" class="h-12 w-12 text-slate-400 mx-auto mb-3"></i>
+                        <h3 class="text-xl font-semibold text-slate-700">İyi Tatiller!</h3>
+                        <p class="text-slate-500 mt-2">Bugün hafta sonu olduğu için nöbetçi öğretmen bulunmamaktadır.</p>
+                    </div>
+                `;
+            } else {
+                const teachers = schedule[dayName] || [];
+                let htmlContent = '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">';
+                
+                locations.forEach((loc, index) => {
+                    const teacher = teachers[index];
+                    if (!teacher) return;
+                    
+                    
+                    htmlContent += `
+                        <div class="flex items-center p-4 bg-slate-50 rounded-lg border border-slate-200 hover:border-blue-300 hover:shadow-md transition-all duration-200">
+                            <div class="h-10 w-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 mr-4 shrink-0">
+                                <i data-lucide="map-pin" class="h-5 w-5"></i>
+                            </div>
+                            <div class="flex-1">
+                                <p class="text-xs font-bold text-slate-400 uppercase tracking-wide mb-0.5">Nöbet Yeri</p>
+                                <h4 class="text-sm font-semibold text-slate-800 leading-tight">${loc}</h4>
+                            </div>
+                            <div class="text-right pl-2 border-l border-slate-200 ml-2">
+                                <div class="flex items-center justify-end gap-1 text-blue-800 font-bold">
+                                    <i data-lucide="user" class="h-4 w-4"></i>
+                                    <span class="text-sm whitespace-nowrap">${teacher === "-" ? "BOŞ" : teacher}</span>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+                htmlContent += '</div>';
+                contentArea.innerHTML = htmlContent;
+            }
+            lucide.createIcons();
+        }
+
+        initWidget();
+    </script>
+
+        <section id="architecture" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-blue-900 mb-4">Mimari Özellikler 🏛</h2>
+                    <p class="text-lg text-slate-600">1914-1916 yılları arasında inşa edilen tarihi mirasımız</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 mb-16">
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                        <h4 class="text-2xl font-bold text-blue-900 mb-6 flex items-center">
+                            <i class="fa-solid fa-building-columns mr-3 text-accent"></i>
+                            Tarihi Bina İnşaatı
+                        </h4>
+                        <p class="text-slate-700 leading-relaxed mb-4">
+                            Mevcut ana taş binanın inşaatına <strong>19 Mayıs 1914'te</strong> başlanmış ve Birinci Dünya Savaşı sırasında <strong>Ekim 1916'da</strong> tamamlanmıştır.
+                        </p>
+                        <p class="text-slate-700 leading-relaxed">
+                            Bina, doğu-batı yönünde uzun dikdörtgen planlı olup bodrum kat dahil üç katlıdır. Kuzey cephesi ön, güney cephesi arka cephe olup her iki uçta ve ortada çıkıntılar bulunmaktadır.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                        <h4 class="text-2xl font-bold text-blue-900 mb-6 flex items-center">
+                            <i class="fa-solid fa-palette mr-3 text-accent"></i>
+                            Mimari Tarz
+                        </h4>
+                        <p class="text-slate-700 leading-relaxed">
+                            Neo-klasik tarzda inşa edilen bina, son dönem Türk mimarisinin gelişmelerini yansıtmaktadır. Binanın ön ve yan duvarları Osmanlı çini sanatının en güzel örnekleri olan kıvrık dal, Rumi ve Palmet dekorları ile süslüdür.
+                        </p>
+                        <div class="mt-6 flex flex-wrap gap-3">
+                            <span class="bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-medium">Kesilmiş Andezit Taş</span>
+                            <span class="bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-medium">Osmanlı Çinileri</span>
+                            <span class="bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-medium">Üç Katlı Yapı</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center p-6 transition-card bg-white rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-landmark text-4xl text-blue-900 mb-4"></i>
+                        <h5 class="font-bold mb-2">Neo-Klasik Mimari</h5>
+                        <p class="text-sm text-slate-500">Türk mimarisinin son dönem en güzel örneklerinden biri.</p>
+                    </div>
+                    <div class="text-center p-6 transition-card bg-white rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-gem text-4xl text-blue-900 mb-4"></i>
+                        <h5 class="font-bold mb-2">Kesilmiş Andezit</h5>
+                        <p class="text-sm text-slate-500">Dayanıklı ve estetik kesilmiş andezit taş işçiliği.</p>
+                    </div>
+                    <div class="text-center p-6 transition-card bg-white rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-layer-group text-4xl text-blue-900 mb-4"></i>
+                        <h5 class="font-bold mb-2">Üç Katlı Yapı</h5>
+                        <p class="text-sm text-slate-500">Bodrum kat dahil üç katlı, işlevsel ve görkemli plan.</p>
+                    </div>
+                    <div class="text-center p-6 transition-card bg-white rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-wifi text-4xl text-blue-900 mb-4"></i>
+                        <h5 class="font-bold mb-2">Modern Eklentiler</h5>
+                        <p class="text-sm text-slate-500">26 derslik, konferans salonu ve olimpik spor salonu.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 1rem;
+            width: 100%;
+        }
+
+        .countdown-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        
+        #panelOverlay {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: translateY(100%);
+            opacity: 0;
+        }
+
+        #panelOverlay.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        
+        .time-box {
+            flex: 1;
+            min-width: 0; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 0.5rem 0.25rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center m-0 p-0 overflow-x-hidden">
+
+    
+    <div class="flex flex-col items-center justify-center w-full px-4">
+        <button onclick="togglePanel()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-5 px-10 rounded-full shadow-2xl transform transition hover:scale-110 flex items-center gap-3 text-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span class="whitespace-nowrap">YKS Geri Sayım & Sınav Sonucunu Aç</span>
+        </button>
+        <p class="mt-4 text-gray-500 text-sm font-medium"></p>
+    </div>
+
+    
+    <div id="panelOverlay" class="fixed inset-0 bg-slate-900 z-50 overflow-y-auto hidden flex flex-col items-center p-4 sm:p-6 text-white">
+        
+        
+        <button onclick="togglePanel()" class="absolute top-4 right-4 sm:top-6 sm:right-6 text-gray-400 hover:text-white transition focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 sm:h-10 sm:w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <h1 class="text-3xl sm:text-4xl font-bold mb-2 mt-12 text-indigo-400 text-center">Hedef YKS</h1>
+        <p class="text-gray-400 mb-8 sm:mb-12 text-center text-sm sm:text-base">Başarıya giden yolda zamanını yönet.</p>
+
+        
+        <div class="countdown-grid mb-12">
+            
+            <div class="glass-card p-4 sm:p-6 flex flex-col items-center">
+                <h2 class="text-lg sm:text-xl font-semibold mb-4 text-orange-400">12. Sınıf (YKS 2026)</h2>
+                <div id="timer-12" class="w-full">Yükleniyor...</div>
+            </div>
+
+            
+            <div class="glass-card p-4 sm:p-6 flex flex-col items-center">
+                <h2 class="text-lg sm:text-xl font-semibold mb-4 text-emerald-400">11. Sınıf (YKS 2027)</h2>
+                <div id="timer-11" class="w-full">Yükleniyor...</div>
+            </div>
+
+            
+            <div class="glass-card p-4 sm:p-6 flex flex-col items-center">
+                <h2 class="text-lg sm:text-xl font-semibold mb-4 text-sky-400">10. Sınıf (YKS 2028)</h2>
+                <div id="timer-10" class="w-full">Yükleniyor...</div>
+            </div>
+
+            
+            <div class="glass-card p-4 sm:p-6 flex flex-col items-center">
+                <h2 class="text-lg sm:text-xl font-semibold mb-4 text-purple-400">9. Sınıf (YKS 2029)</h2>
+                <div id="timer-9" class="w-full">Yükleniyor...</div>
+            </div>
+        </div>
+
+        
+        <div class="mt-auto mb-10 w-full max-w-md">
+            <div class="bg-indigo-900/40 rounded-2xl p-6 sm:p-8 border border-indigo-500/30 text-center shadow-xl">
+                <h3 class="text-lg font-medium mb-4">Özdebir Sınav Sonucu</h3>
+                <a id="radioBtn" href="#" target="_blank" class="inline-flex items-center gap-2 bg-indigo-500 hover:bg-indigo-600 text-white px-8 py-3 rounded-xl font-bold transition shadow-lg shadow-indigo-500/20">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" />
+                    </svg>
+                    Sonucu Kontrol Et
+                </a>
+                <p class="text-xs text-gray-500 mt-4 italic">Özdebir Sonuç</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const RADIO_URL = "https://okul.ozdebir.net/student/login.php"; 
+        document.getElementById('radioBtn').href = RADIO_URL;
+
+        const yksDates = {
+            12: new Date("June 20, 2026 10:15:00").getTime(),
+            11: new Date("June 19, 2027 10:15:00").getTime(),
+            10: new Date("June 17, 2028 10:15:00").getTime(),
+            9:  new Date("June 16, 2029 10:15:00").getTime()
+        };
+
+        function togglePanel() {
+            const panel = document.getElementById('panelOverlay');
+            if (panel.classList.contains('hidden')) {
+                panel.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+                setTimeout(() => panel.classList.add('active'), 10);
+            } else {
+                panel.classList.remove('active');
+                document.body.style.overflow = 'auto';
+                setTimeout(() => panel.classList.add('hidden'), 400);
+            }
+        }
+
+        function updateCountdowns() {
+            const now = new Date().getTime();
+
+            for (let grade in yksDates) {
+                const distance = yksDates[grade] - now;
+                const element = document.getElementById(`timer-${grade}`);
+
+                if (distance < 0) {
+                    element.innerHTML = "<div class='text-center text-xl font-bold'>Sınav Başladı!</div>";
+                    continue;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                element.innerHTML = `
+                    <div class="flex items-center justify-between w-full max-w-[320px] mx-auto">
+                        <div class="time-box bg-white/5 rounded-lg border border-white/10">
+                            <span class="text-xl sm:text-3xl font-mono font-bold leading-tight">${days}</span>
+                            <span class="text-[8px] sm:text-[10px] uppercase text-gray-400 font-bold tracking-tighter sm:tracking-normal mt-1">GÜN</span>
+                        </div>
+                        <div class="text-indigo-500 font-bold text-lg sm:text-2xl px-1 sm:px-2">:</div>
+                        <div class="time-box bg-white/5 rounded-lg border border-white/10">
+                            <span class="text-xl sm:text-3xl font-mono font-bold leading-tight">${hours}</span>
+                            <span class="text-[8px] sm:text-[10px] uppercase text-gray-400 font-bold tracking-tighter sm:tracking-normal mt-1">SAAT</span>
+                        </div>
+                        <div class="text-indigo-500 font-bold text-lg sm:text-2xl px-1 sm:px-2">:</div>
+                        <div class="time-box bg-white/5 rounded-lg border border-white/10">
+                            <span class="text-xl sm:text-3xl font-mono font-bold leading-tight">${minutes}</span>
+                            <span class="text-[8px] sm:text-[10px] uppercase text-gray-400 font-bold tracking-tighter sm:tracking-normal mt-1">DK</span>
+                        </div>
+                        <div class="text-indigo-500 font-bold text-lg sm:text-2xl px-1 sm:px-2">:</div>
+                        <div class="time-box bg-white/5 rounded-lg border border-white/10">
+                            <span class="text-xl sm:text-3xl font-mono font-bold leading-tight text-indigo-400">${seconds}</span>
+                            <span class="text-[8px] sm:text-[10px] uppercase text-gray-400 font-bold tracking-tighter sm:tracking-normal mt-1">SN</span>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        setInterval(updateCountdowns, 1000);
+        updateCountdowns();
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1.5rem;
+        }
+        #careerOverlay {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: scale(0.95);
+            opacity: 0;
+            visibility: hidden;
+        }
+        #careerOverlay.active {
+            transform: scale(1);
+            opacity: 1;
+            visibility: visible;
+        }
+        .option-btn {
+            transition: all 0.2s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .option-btn:hover {
+            background: rgba(99, 102, 241, 0.2);
+            border-color: #6366f1;
+            transform: translateX(10px);
+        }
+        .progress-bar { transition: width 0.4s ease; }
+        
+        
+        html, body { height: 100%; margin: 0; padding: 0; }
+    </style>
+</head>
+
+<body class="bg-slate-50 h-full w-full grid place-items-center relative overflow-hidden">
+
+    
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-emerald-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
+        <div class="absolute top-[-10%] right-[-10%] w-96 h-96 bg-indigo-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
+    </div>
+
+    
+    <div class="flex flex-col items-center justify-center w-full max-w-md p-6 text-center mx-auto z-10">
+        <h1 class="text-3xl font-bold text-slate-800 mb-2">Kariyerini Keşfet</h1>
+        <p class="text-slate-500 mb-8">Kişiliğine en uygun mesleği bulmak için analizi başlat.</p>
+        
+        <button onclick="openCareerPanel()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-5 px-10 rounded-full shadow-xl transform transition hover:scale-105 flex items-center justify-center gap-3 w-full">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+            </svg>
+            <span class="text-lg">Geleceğini Belirle: Meslek Testi</span>
+        </button>
+        <p class="mt-4 text-gray-400 text-xs italic tracking-wider">%100 DOĞRULUK PAYI İLE ANALİZ</p>
+    </div>
+
+    
+    <div id="careerOverlay" class="fixed inset-0 bg-slate-950 z-[100] overflow-y-auto flex flex-col items-center p-4 sm:p-8 text-white">
+        
+        
+        <button onclick="closeCareerPanel()" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors z-50 p-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <div class="w-full max-w-3xl mt-10 flex-grow flex flex-col justify-center">
+            
+            <div id="startScreen" class="text-center py-10">
+                <div class="inline-block p-6 rounded-full bg-emerald-500/10 mb-8 border border-emerald-500/20 shadow-[0_0_30px_rgba(16,185,129,0.2)]">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.618.309a2 2 0 01-1.845 0l-.618-.309a6 6 0 00-3.86-.517l-2.387.477a2 2 0 00-1.022.547V18a2 2 0 002 2h11a2 2 0 002-2v-2.572z" />
+                    </svg>
+                </div>
+                <h2 class="text-4xl font-bold text-white mb-6">Profesyonel Kariyer Analizi</h2>
+                <p class="text-slate-400 mb-10 text-lg leading-relaxed max-w-2xl mx-auto">
+                    Bu test, RIASEC modeli baz alınarak hazırlanmış 15 soruluk kapsamlı bir analizdir. 
+                    Verdiğin cevaplara göre sana en uygun meslek ve o meslek için Türkiye'nin en iyi üniversiteleri belirlenecektir.
+                </p>
+                <button onclick="startTest()" class="bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white px-14 py-5 rounded-2xl font-bold text-xl transition-all shadow-lg shadow-emerald-500/20 hover:shadow-emerald-500/40 hover:-translate-y-1">
+                    Analize Başla
+                </button>
+            </div>
+
+            
+            <div id="quizScreen" class="hidden w-full max-w-2xl mx-auto">
+                <div class="mb-8">
+                    <div class="flex justify-between items-end mb-3">
+                        <span id="questionCount" class="text-emerald-400 font-bold text-lg">Soru 1/15</span>
+                        <span id="progressText" class="text-slate-500 text-sm">İlerleme: %0</span>
+                    </div>
+                    <div class="w-full bg-slate-800 h-3 rounded-full overflow-hidden">
+                        <div id="progressBar" class="progress-bar bg-gradient-to-r from-emerald-500 to-teal-400 h-full rounded-full shadow-[0_0_10px_rgba(16,185,129,0.5)]" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 sm:p-10 animate-fade-in">
+                    <h3 id="questionText" class="text-xl sm:text-2xl font-semibold mb-8 leading-relaxed text-white">Soru içeriği buraya gelecek?</h3>
+                    <div id="optionsContainer" class="flex flex-col gap-4">
+                        
+                    </div>
+                </div>
+            </div>
+
+            
+            <div id="resultScreen" class="hidden pb-20 w-full max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-emerald-400 font-bold tracking-[0.2em] uppercase mb-3 text-sm">Analiz Tamamlandı</h2>
+                    <h3 class="text-4xl sm:text-5xl font-bold text-white">Sana En Uygun Kariyer Yolu</h3>
+                </div>
+
+                <div class="glass-card p-8 sm:p-12 border-emerald-500/30 bg-emerald-500/5 mb-10 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-32 bg-emerald-500/10 rounded-full filter blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:bg-emerald-500/20 transition-all duration-700"></div>
+                    
+                    <div class="relative z-10">
+                        <div id="careerBadge" class="inline-block px-4 py-1.5 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold mb-6 tracking-wide border border-emerald-500/20">MÜHENDİSLİK & TEKNOLOJİ</div>
+                        <h4 id="careerTitle" class="text-3xl sm:text-4xl font-bold mb-6 text-white leading-tight">Yazılım Mühendisi</h4>
+                        <p id="careerDesc" class="text-slate-300 text-lg leading-relaxed mb-0">Analitik düşünme yeteneğin ve problem çözme tutkun seni teknoloji dünyasının mimarı yapıyor.</p>
+                    </div>
+                </div>
+
+                <h5 class="text-xl font-bold mb-6 flex items-center gap-3 text-indigo-300 border-b border-indigo-500/30 pb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                    Bu Bölüm İçin En İyi 10 Üniversite
+                </h5>
+
+                <div id="uniList" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    
+                </div>
+
+                <div class="mt-12 text-center">
+                    <button onclick="restartTest()" class="px-8 py-4 rounded-xl border border-slate-700 hover:bg-slate-800 text-slate-400 hover:text-white transition-all font-medium flex items-center gap-2 mx-auto group">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 group-hover:-rotate-180 transition-transform duration-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                        </svg>
+                        Testi Yeniden Çöz
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        
+        const careerData = {
+            "INVESTIGATIVE": {
+                badge: "ARAŞTIRMACI & BİLİM",
+                title: "Yapay Zeka Uzmanı / Tıp Doktoru",
+                desc: "Zihinsel aktivitelerden keyif alan, gözlem yapmayı ve analiz etmeyi seven bir yapın var. Karmaşık sorunları çözmek ve veriler arasındaki gizli bağlantıları bulmak senin için bir tutku.",
+                unis: ["Koç Üniversitesi", "Hacettepe Üniversitesi", "İstanbul Teknik Üniversitesi", "ODTÜ", "Bilkent Üniversitesi", "Boğaziçi Üniversitesi", "Ankara Üniversitesi", "Sabancı Üniversitesi", "Ege Üniversitesi", "Cerrahpaşa Tıp Fakültesi"]
+            },
+            "ARTISTIC": {
+                badge: "YARATICI & TASARIM",
+                title: "Mimar / Dijital Tasarımcı / Sanat Yönetmeni",
+                desc: "Kurallardan ziyade estetik ve özgürlüğe önem veriyorsun. Hayal gücünü somut projelere dönüştürmek, renkler ve formlarla kendini ifade etmek senin en güçlü yanın.",
+                unis: ["Mimar Sinan Güzel Sanatlar", "İstanbul Teknik Üniversitesi", "ODTÜ", "Yıldız Teknik Üniversitesi", "Boğaziçi Üniversitesi", "Bilkent Üniversitesi", "Sabancı Üniversitesi", "İzmir Yüksek Teknoloji", "Dokuz Eylül Üniversitesi", "Anadolu Üniversitesi"]
+            },
+            "SOCIAL": {
+                badge: "SOSYAL & EĞİTİM",
+                title: "Psikolog / Uluslararası İlişkiler / Eğitimci",
+                desc: "İnsanlarla iletişim kurmak, onlara yardım etmek ve toplumsal sorunlara çözüm üretmek senin doğal yeteneğin. Empati yeteneğin seni bu alanlarda vazgeçilmez kılıyor.",
+                unis: ["Boğaziçi Üniversitesi", "Koç Üniversitesi", "Galatasaray Üniversitesi", "ODTÜ", "Ankara Üniversitesi", "Hacettepe Üniversitesi", "Bilkent Üniversitesi", "İstanbul Üniversitesi", "Sabancı Üniversitesi", "Bahçeşehir Üniversitesi"]
+            },
+            "ENTERPRISING": {
+                badge: "GİRİŞİMCİ & YÖNETİM",
+                title: "CEO / İşletme Yöneticisi / Hukukçu",
+                desc: "Liderlik vasıfların yüksek, ikna kabiliyetin çok güçlü. Risk almaktan çekinmiyor, insanları organize etmeyi ve büyük projeleri yönetmeyi seviyorsun.",
+                unis: ["Koç Üniversitesi", "Bilkent Üniversitesi", "Boğaziçi Üniversitesi", "Sabancı Üniversitesi", "İstanbul Üniversitesi (Hukuk)", "Ankara Üniversitesi (Hukuk)", "Galatasaray Üniversitesi", "Özyeğin Üniversitesi", "ODTÜ", "Marmara Üniversitesi"]
+            },
+            "REALISTIC": {
+                badge: "TEKNİK & MÜHENDİSLİK",
+                title: "Makine / Havacılık Mühendisi / Pilot",
+                desc: "Pratik çözümler üretmek, makinelerle çalışmak ve somut çıktılar elde etmek senin için en uygun alan. 'Nasıl çalışır?' sorusunun cevabını bulmak senin işin.",
+                unis: ["İstanbul Teknik Üniversitesi", "ODTÜ", "Yıldız Teknik Üniversitesi", "Koç Üniversitesi", "Bilkent Üniversitesi", "Boğaziçi Üniversitesi", "Gebze Teknik Üniversitesi", "Dokuz Eylül Üniversitesi", "Gazi Üniversitesi", "İzmir Ekonomi Üniversitesi"]
+            }
+        };
+
+        const questions = [
+            { q: "Bir sorunu çözerken önceliğin nedir?", a: [{t: "Verileri analiz edip kök nedeni bulmak", s: "INVESTIGATIVE"}, {t: "Hızlı ve pratik bir çözüm uygulamak", s: "REALISTIC"}, {t: "Ekibi organize edip görevi dağıtmak", s: "ENTERPRISING"}, {t: "Daha önce denenmemiş yaratıcı bir yol denemek", s: "ARTISTIC"}]},
+            { q: "Hangi ortamda çalışırken zamanın nasıl geçtiğini anlamazsın?", a: [{t: "Laboratuvar, kütüphane veya sessiz bir oda", s: "INVESTIGATIVE"}, {t: "Atölye, şantiye veya açık hava", s: "REALISTIC"}, {t: "İnsanlarla dolu sosyal alanlar veya toplantı odaları", s: "SOCIAL"}, {t: "Sanat stüdyosu veya tasarım ofisi", s: "ARTISTIC"}]},
+            { q: "Bir grup projesinde genellikle hangi rolü üstlenirsin?", a: [{t: "Liderlik yapmak ve stratejiyi belirlemek", s: "ENTERPRISING"}, {t: "Araştırmayı yapmak ve bilgi toplamak", s: "INVESTIGATIVE"}, {t: "Sunumu görselleştirmek ve tasarlamak", s: "ARTISTIC"}, {t: "Grup içi iletişimi ve huzuru sağlamak", s: "SOCIAL"}]},
+            { q: "Boş zamanlarında ne yapmak seni daha çok tatmin eder?", a: [{t: "Bozuk bir cihazı tamir etmek veya bir şeyler inşa etmek", s: "REALISTIC"}, {t: "Bilimsel makale okumak veya belgesel izlemek", s: "INVESTIGATIVE"}, {t: "Arkadaşlarınla dertleşmek veya yardım organizasyonuna katılmak", s: "SOCIAL"}, {t: "Resim yapmak, yazı yazmak veya enstrüman çalmak", s: "ARTISTIC"}]},
+            { q: "Karmaşık bir matematik problemi veya bulmaca karşısında ne hissedersin?", a: [{t: "Heyecan verici bir zeka oyunu", s: "INVESTIGATIVE"}, {t: "Gerekliyse çözerim, ama uygulama daha önemli", s: "REALISTIC"}, {t: "Sıkıcı bulurum, insan ilişkilerine odaklanmayı tercih ederim", s: "SOCIAL"}, {t: "Çok kuralcı, daha özgür ve estetik işler isterim", s: "ARTISTIC"}]},
+            { q: "Bir şirketin sahibi olsan hangi departmanla bizzat ilgilenirdin?", a: [{t: "AR-GE (Araştırma Geliştirme)", s: "INVESTIGATIVE"}, {t: "Satış, Pazarlama ve Büyüme Stratejileri", s: "ENTERPRISING"}, {t: "İnsan Kaynakları ve Çalışan Mutluluğu", s: "SOCIAL"}, {t: "Üretim Hattı ve Teknik Altyapı", s: "REALISTIC"}]},
+            { q: "İnsanları ikna etme konusunda kendine ne kadar güveniyorsun?", a: [{t: "Çok yüksek, istediğimi alana kadar konuşabilirim", s: "ENTERPRISING"}, {t: "Eğer elimde somut veriler ve kanıtlar varsa evet", s: "INVESTIGATIVE"}, {t: "İnsanları kırmadan, duygusal bağ kurarak ikna ederim", s: "SOCIAL"}, {t: "İkna etmekle uğraşmam, işimi yaparım sonuç konuşur", s: "REALISTIC"}]},
+            { q: "Lise yıllarında en çok hangi ders ilgini çekerdi?", a: [{t: "Fizik, Biyoloji veya Kimya", s: "INVESTIGATIVE"}, {t: "Resim, Müzik veya Edebiyat", s: "ARTISTIC"}, {t: "Psikoloji, Sosyoloji veya Felsefe", s: "SOCIAL"}, {t: "Matematik, Geometri veya Atölye dersleri", s: "REALISTIC"}]},
+            { q: "Bir müzede gezersen hangi bölüm seni daha çok etkiler?", a: [{t: "Antik savaş aletleri, arabalar veya mekanik icatlar", s: "REALISTIC"}, {t: "Modern sanat eserleri ve heykeller", s: "ARTISTIC"}, {t: "Dinozor fosilleri, uzay bölümü veya bilim tarihi", s: "INVESTIGATIVE"}, {t: "Eski kültürlerin yaşam tarzı ve sosyal yapıları", s: "SOCIAL"}]},
+            { q: "Gelecekteki kariyerinde senin için en önemli motivasyon nedir?", a: [{t: "Yüksek kazanç, statü ve yönetim gücü", s: "ENTERPRISING"}, {t: "İnsanlığa fayda sağlamak ve hayatlara dokunmak", s: "SOCIAL"}, {t: "Özgün bir eser bırakmak ve kendini ifade etmek", s: "ARTISTIC"}, {t: "Evrenin sırlarını çözmek ve uzmanlaşmak", s: "INVESTIGATIVE"}]},
+            { q: "Evde bir eşya bozulduğunda ilk tepkin ne olur?", a: [{t: "Kullanma kılavuzunu okuyup çalışma prensibini anlarım", s: "INVESTIGATIVE"}, {t: "Hemen tornavidayı alıp içini açarım", s: "REALISTIC"}, {t: "Yenisini almak veya servisi aramak için bütçe planlarım", s: "ENTERPRISING"}, {t: "Tasarımındaki hatayı eleştirir, daha güzelini hayal ederim", s: "ARTISTIC"}]},
+            { q: "İnsan psikolojisi ve davranışları ilgini çekiyor mu?", a: [{t: "Kesinlikle, insanları anlamak ve dinlemek harika", s: "SOCIAL"}, {t: "Nörolojik ve biyolojik altyapısı ilgimi çeker", s: "INVESTIGATIVE"}, {t: "Onları yönetmek ve yönlendirmek için evet", s: "ENTERPRISING"}, {t: "Sadece duyguların sanatsal dışavurumu ilgimi çeker", s: "ARTISTIC"}]},
+            { q: "İdeal çalışma stilin hangisidir?", a: [{t: "Sessiz bir ortamda, tek başıma derin odaklanma", s: "INVESTIGATIVE"}, {t: "Büyük bir ekip ile sürekli iletişim halinde", s: "SOCIAL"}, {t: "Yönetici pozisyonunda, başkalarını denetleyerek", s: "ENTERPRISING"}, {t: "Sahada, hareket halinde ve ellerimi kullanarak", s: "REALISTIC"}]},
+            { q: "Hata yapmaktan ne kadar korkarsın?", a: [{t: "Hata bir veri kaybıdır, analiz edip düzeltirim", s: "INVESTIGATIVE"}, {t: "Eserim mükemmel olmalı, hata estetiği bozar", s: "ARTISTIC"}, {t: "Sistemi öyle kurarım ki hata payı sıfır olur", s: "REALISTIC"}, {t: "Hataları telafi edecek ekibim ve stratejim vardır", s: "ENTERPRISING"}]},
+            { q: "Dünyaya nasıl bir iz bırakmak istersin?", a: [{t: "Çığır açan bilimsel bir buluş", s: "INVESTIGATIVE"}, {t: "Dünya çapında tanınan dev bir marka", s: "ENTERPRISING"}, {t: "Yüzyıllar sonra bile hatırlanacak bir sanat eseri", s: "ARTISTIC"}, {t: "Yardım edilmiş ve hayatı değişmiş binlerce insan", s: "SOCIAL"}]}
+        ];
+
+        let currentQuestion = 0;
+        let scores = { INVESTIGATIVE: 0, ARTISTIC: 0, SOCIAL: 0, ENTERPRISING: 0, REALISTIC: 0 };
+
+        function openCareerPanel() {
+            document.getElementById('careerOverlay').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCareerPanel() {
+            document.getElementById('careerOverlay').classList.remove('active');
+            document.body.style.overflow = 'auto';
+            setTimeout(restartTest, 500);
+        }
+
+        function startTest() {
+            document.getElementById('startScreen').classList.add('hidden');
+            document.getElementById('quizScreen').classList.remove('hidden');
+            showQuestion();
+        }
+
+        function showQuestion() {
+            const q = questions[currentQuestion];
+            const container = document.getElementById('optionsContainer');
+            
+            document.getElementById('questionText').innerText = q.q;
+            document.getElementById('questionCount').innerText = `Soru ${currentQuestion + 1}/${questions.length}`;
+            
+            const progress = Math.round(((currentQuestion) / questions.length) * 100);
+            document.getElementById('progressBar').style.width = `${progress}%`;
+            document.getElementById('progressText').innerText = `İlerleme: %${progress}`;
+
+            container.innerHTML = "";
+
+            q.a.forEach((option, index) => {
+                const btn = document.createElement('button');
+                btn.className = "option-btn w-full text-left p-5 rounded-xl bg-white/5 text-slate-200 font-medium hover:text-white flex items-center group animate-fade-in-up";
+                btn.style.animationDelay = `${index * 50}ms`;
+                btn.innerHTML = `
+                    <div class="w-6 h-6 rounded-full border border-slate-500 mr-4 group-hover:bg-emerald-500 group-hover:border-emerald-500 transition-colors flex items-center justify-center">
+                        <div class="w-2 h-2 rounded-full bg-white opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <span>${option.t}</span>
+                `;
+                btn.onclick = () => handleAnswer(option.s);
+                container.appendChild(btn);
+            });
+        }
+
+        function handleAnswer(scoreKey) {
+            scores[scoreKey]++;
+            currentQuestion++;
+
+            if (currentQuestion < questions.length) {
+                showQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        function showResult() {
+            document.getElementById('quizScreen').classList.add('hidden');
+            document.getElementById('resultScreen').classList.remove('hidden');
+
+            let topType = Object.keys(scores).reduce((a, b) => scores[a] > scores[b] ? a : b);
+            const result = careerData[topType];
+
+            document.getElementById('careerBadge').innerText = result.badge;
+            document.getElementById('careerTitle').innerText = result.title;
+            document.getElementById('careerDesc').innerText = result.desc;
+
+            const uniContainer = document.getElementById('uniList');
+            uniContainer.innerHTML = "";
+
+            result.unis.forEach((uni, index) => {
+                const div = document.createElement('div');
+                div.className = "flex items-center gap-3 p-4 bg-white/5 rounded-xl border border-white/5 hover:border-emerald-500/30 hover:bg-white/10 transition duration-300 group";
+                div.innerHTML = `
+                    <span class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-lg bg-emerald-500/20 text-emerald-400 font-bold text-sm group-hover:bg-emerald-500 group-hover:text-white transition-colors">${index + 1}</span>
+                    <span class="text-slate-300 font-medium group-hover:text-white transition-colors">${uni}</span>
+                `;
+                uniContainer.appendChild(div);
+            });
+        }
+
+        function restartTest() {
+            currentQuestion = 0;
+            scores = { INVESTIGATIVE: 0, ARTISTIC: 0, SOCIAL: 0, ENTERPRISING: 0, REALISTIC: 0 };
+            document.getElementById('resultScreen').classList.add('hidden');
+            document.getElementById('startScreen').classList.remove('hidden');
+            document.getElementById('quizScreen').classList.add('hidden');
+        }
+    </script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    
+    
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Merriweather', serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <div id="root"></div>
+
+    <script type="text/babel">
+        
+        const Icon = ({ path, size = 24, className = "" }) => (
+            <svg 
+                xmlns="http://www.w3.org/2000/svg" 
+                width={size} 
+                height={size} 
+                viewBox="0 0 24 24" 
+                fill="none" 
+                stroke="currentColor" 
+                strokeWidth="2" 
+                strokeLinecap="round" 
+                strokeLinejoin="round" 
+                className={className}
+            >
+                <g dangerouslySetInnerHTML={{ __html: path }} />
+            </svg>
+        );
+
+        const Icons = {
+            BookOpen: (props) => <Icon {...props} path='<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>' />,
+            Feather: (props) => <Icon {...props} path='<path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path><line x1="16" y1="8" x2="2" y2="22"></line><line x1="17.5" y1="15" x2="9" y2="15"></line>' />,
+            AlignLeft: (props) => <Icon {...props} path='<line x1="17" y1="10" x2="3" y2="10"></line><line x1="21" y1="6" x2="3" y2="6"></line><line x1="21" y1="14" x2="3" y2="14"></line><line x1="17" y1="18" x2="3" y2="18"></line>' />,
+            Music: (props) => <Icon {...props} path='<path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle>' />,
+            BarChart2: (props) => <Icon {...props} path='<line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line>' />,
+            Info: (props) => <Icon {...props} path='<circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line>' />,
+            RefreshCw: (props) => <Icon {...props} path='<polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>' />,
+            Type: (props) => <Icon {...props} path='<polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" y1="20" x2="15" y2="20"></line><line x1="12" y1="4" x2="12" y2="20"></line>' />,
+            Scissors: (props) => <Icon {...props} path='<circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line>' />
+        };
+
+        
+
+        const VOWELS = ['a', 'e', 'ı', 'i', 'o', 'ö', 'u', 'ü', 'â', 'î', 'û'];
+        const LONG_VOWELS = ['â', 'î', 'û'];
+
+        const PoemAnalyzer = () => {
+            const [text, setText] = React.useState("");
+            const [analysis, setAnalysis] = React.useState(null);
+
+            const samplePoems = [
+                {
+                    title: "Koşma (Karacaoğlan)",
+                    content: `Vara vara vardım ol kara taşa
+Hasret ettin beni kavim kardaşa
+Sebep gözden akan bu kanlı yaşa
+Bir ayrılık bir yoksulluk bir ölüm`
+                },
+                {
+                    title: "Gazel (Fuzuli)",
+                    content: `Beni candan usandırdı cefadan yar usanmaz mı
+Felekler yandı ahımdan muradım şem'i yanmaz mı
+Kamu bimarına canan deva-yı derd eder ihsan
+Niçin kılmaz bana derman beni bimar sanmaz mı`
+                }
+            ];
+
+            const handleAnalyze = () => {
+                if (!text.trim()) return;
+                
+                const lines = text.split('\n').map(l => l.trim()).filter(l => l.length > 0);
+                const lineStats = lines.map(analyzeLine);
+                const rhymeData = analyzeRhymeScheme(lines);
+                const frequencies = analyzeSoundArts(text);
+                const structure = analyzeStructure(lines, lineStats);
+
+                setAnalysis({
+                    lines,
+                    lineStats,
+                    rhymeData,
+                    frequencies,
+                    structure
+                });
+            };
+
+            const analyzeLine = (line) => {
+                const words = line.replace(/[.,;!?":-]/g, '').split(/\s+/);
+                const syllables = getSyllables(line);
+                const aruzVisual = syllables.map((syl, index) => {
+                    const cleanSyl = syl.replace(/[^a-zA-ZâîûÂÎÛ]/g, '').toLowerCase();
+                    const lastChar = cleanSyl.slice(-1);
+                    if (index === syllables.length - 1) return '-';
+                    if (LONG_VOWELS.some(v => cleanSyl.includes(v))) return '-';
+                    return VOWELS.includes(lastChar) ? '.' : '-';
+                });
+
+                return {
+                    wordCount: words.length,
+                    syllableCount: countVowels(line),
+                    aruzVisual: aruzVisual
+                };
+            };
+
+            const getSyllables = (word) => {
+                return word.match(/[^aeıioöuüâîû]*[aeıioöuüâîû][^aeıioöuüâîû]*/gi) || [];
+            };
+
+            const countVowels = (str) => {
+                let count = 0;
+                for (let char of str.toLowerCase()) {
+                    if (VOWELS.includes(char)) count++;
+                }
+                return count;
+            };
+
+            const analyzeRhymeScheme = (lines) => {
+                const cleanLines = lines.map(l => l.replace(/[^a-zA-ZâîûÂÎÛçğıöşüÇĞİÖŞÜ]/g, '').toLowerCase());
+                const endings = cleanLines.map(l => l.slice(-4));
+                
+                let scheme = [];
+                let schemeMap = {};
+                let nextChar = 'a';
+
+                endings.forEach(end => {
+                    let foundMatch = false;
+                    Object.keys(schemeMap).forEach(key => {
+                        if (end.slice(-2) === key.slice(-2) || key.slice(-2) === end.slice(-2)) {
+                            scheme.push(schemeMap[key]);
+                            foundMatch = true;
+                        }
+                    });
+                    
+                    if (!foundMatch) {
+                        schemeMap[end] = nextChar;
+                        scheme.push(nextChar);
+                        nextChar = String.fromCharCode(nextChar.charCodeAt(0) + 1);
+                    }
+                });
+
+                return {
+                    scheme: scheme,
+                    details: "Kafiye örgüsü, dize sonlarındaki ses benzerliklerine göre çıkarılmıştır."
+                };
+            };
+
+            const analyzeSoundArts = (text) => {
+                const cleanText = text.toLowerCase().replace(/[^a-zâîûçğıöşü]/g, '');
+                const counts = {};
+                
+                for (let char of cleanText) {
+                    counts[char] = (counts[char] || 0) + 1;
+                }
+
+                const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+                const alliteration = sorted.filter(([char]) => !VOWELS.includes(char)).slice(0, 3);
+                const assonance = sorted.filter(([char]) => VOWELS.includes(char)).slice(0, 3);
+
+                return { alliteration, assonance };
+            };
+
+            const analyzeStructure = (lines, stats) => {
+                const lineCount = lines.length;
+                let unit = "Bilinmiyor";
+                if (lineCount === 2) unit = "Beyit";
+                else if (lineCount === 3) unit = "Bent (Üçlük)";
+                else if (lineCount === 4) unit = "Dörtlük";
+                else if (lineCount > 4) unit = "Bent";
+
+                const avgSyllable = Math.round(stats.reduce((acc, curr) => acc + curr.syllableCount, 0) / lines.length);
+                
+                let form = "Serbest Şiir";
+                if (avgSyllable === 7 && unit === "Dörtlük") form = "Mani (Tahmini)";
+                else if (avgSyllable === 11 && unit === "Dörtlük") form = "Koşma (Tahmini)";
+                else if (avgSyllable === 8 && unit === "Dörtlük") form = "Semai (Tahmini)";
+                else if (unit === "Beyit" && lineCount >= 10) form = "Gazel veya Kaside Olabilir";
+
+                return { unit, form, avgSyllable };
+            };
+
+            return (
+                <div className="min-h-screen p-4 md:p-8">
+                    <div className="max-w-5xl mx-auto">
+                        
+                        {/* Baslık */}
+                        <div className="flex items-center gap-3 mb-8 border-b border-slate-200 pb-4">
+                            <div className="p-3 bg-indigo-600 rounded-lg text-white">
+                                <Icons.Feather size={32} />
+                            </div>
+                            <div>
+                                <h1 className="text-3xl font-bold text-slate-800">Mimalzade 🪶</h1>
+                                <p className="text-slate-500"></p>
+                            </div>
+                        </div>
+
+                        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                            
+                            {/* ... */}
+                            <div className="space-y-4">
+                                <div className="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                                    <div className="flex justify-between items-center mb-4">
+                                        <h2 className="text-lg font-semibold flex items-center gap-2">
+                                            <Icons.BookOpen size={20} className="text-indigo-600"/>
+                                            Şiiri Giriniz
+                                        </h2>
+                                        <div className="flex gap-2">
+                                            {samplePoems.map((poem, idx) => (
+                                                <button 
+                                                    key={idx}
+                                                    onClick={() => setText(poem.content)}
+                                                    className="text-xs bg-slate-100 hover:bg-slate-200 px-3 py-1 rounded-full transition-colors"
+                                                >
+                                                    {poem.title}
+                                                </button>
+                                            ))}
+                                        </div>
+                                    </div>
+                                    
+                                    <textarea
+                                        value={text}
+                                        onChange={(e) => setText(e.target.value)}
+                                        placeholder="Şiirinizi buraya yapıştırın veya yazın..."
+                                        className="w-full h-64 p-4 rounded-lg border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none resize-none font-serif text-lg leading-relaxed bg-slate-50"
+                                    />
+                                    
+                                    <div className="mt-4 flex justify-end">
+                                        <button
+                                            onClick={handleAnalyze}
+                                            disabled={!text}
+                                            className="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-lg flex items-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed font-medium"
+                                        >
+                                            <Icons.RefreshCw size={18} />
+                                            Şiiri Analiz Et
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {/* ... */}
+                            <div className="space-y-6">
+                                {!analysis && (
+                                    <div className="h-full flex flex-col items-center justify-center text-slate-400 border-2 border-dashed border-slate-200 rounded-xl p-8">
+                                        <Icons.BarChart2 size={48} className="mb-4 opacity-20" />
+                                        <p>Analiz sonuçlarını görmek için bir şiir girin.</p>
+                                    </div>
+                                )}
+
+                                {analysis && (
+                                    <React.Fragment>
+                                        {/* ... */}
+                                        <div className="bg-white p-6 rounded-xl shadow-sm border border-slate-200 relative overflow-hidden">
+                                            <div className="absolute top-0 right-0 w-24 h-24 bg-indigo-50 rounded-bl-full -mr-4 -mt-4 z-0"></div>
+                                            <h3 className="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2 relative z-10">
+                                                <Icons.AlignLeft size={20} className="text-indigo-600" />
+                                                Yapısal Özellikler
+                                            </h3>
+                                            <div className="grid grid-cols-2 gap-4 relative z-10">
+                                                <div className="p-3 bg-slate-50 rounded-lg">
+                                                    <span className="text-sm text-slate-500 block">Nazım Birimi</span>
+                                                    <span className="text-lg font-semibold text-indigo-900">{analysis.structure.unit}</span>
+                                                </div>
+                                                <div className="p-3 bg-slate-50 rounded-lg">
+                                                    <span className="text-sm text-slate-500 block">Tahmini Nazım Şekli</span>
+                                                    <span className="text-lg font-semibold text-indigo-900">{analysis.structure.form}</span>
+                                                </div>
+                                                <div className="p-3 bg-slate-50 rounded-lg">
+                                                    <span className="text-sm text-slate-500 block">Ortalama Hece</span>
+                                                    <span className="text-lg font-semibold text-indigo-900">{analysis.structure.avgSyllable}'li Ölçü</span>
+                                                </div>
+                                                <div className="p-3 bg-slate-50 rounded-lg">
+                                                    <span className="text-sm text-slate-500 block">Dize Sayısı</span>
+                                                    <span className="text-lg font-semibold text-indigo-900">{analysis.lines.length}</span>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        {/* ... */}
+                                        <div className="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                                            <h3 className="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                                                <Icons.Scissors size={20} className="text-indigo-600" />
+                                                Dize Analizi & Ölçü
+                                            </h3>
+                                            <div className="space-y-3">
+                                                {analysis.lines.map((line, idx) => (
+                                                    <div key={idx} className="border-b border-slate-100 last:border-0 pb-3 last:pb-0">
+                                                        <div className="flex justify-between items-end mb-1">
+                                                            <span className="font-serif text-lg text-slate-800">{line}</span>
+                                                            <span className="text-xs font-bold bg-indigo-100 text-indigo-700 px-2 py-1 rounded">
+                                                                {analysis.rhymeData.scheme[idx]?.toUpperCase() || '-'}
+                                                            </span>
+                                                        </div>
+                                                        <div className="flex items-center gap-4 text-xs text-slate-500">
+                                                            <span className="flex items-center gap-1 bg-slate-100 px-2 py-0.5 rounded">
+                                                                <Icons.Type size={12} />
+                                                                {analysis.lineStats[idx].syllableCount} Hece
+                                                            </span>
+                                                            <div className="flex items-center gap-1 font-mono tracking-widest bg-slate-100 px-2 py-0.5 rounded" title="Aruz İskeleti (. açık, - kapalı)">
+                                                                <span>Aruz:</span>
+                                                                {analysis.lineStats[idx].aruzVisual.join(' ')}
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </div>
+
+                                        {/* ... */}
+                                        <div className="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                                            <h3 className="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                                                <Icons.Music size={20} className="text-indigo-600" />
+                                                Ahenk Unsurları
+                                            </h3>
+                                            <div className="grid grid-cols-2 gap-6">
+                                                <div>
+                                                    <h4 className="text-sm font-semibold text-slate-700 mb-2">Aliterasyon (Ünsüzler)</h4>
+                                                    <div className="flex gap-2">
+                                                        {analysis.frequencies.alliteration.map(([char, count]) => (
+                                                            <div key={char} className="flex flex-col items-center bg-orange-50 border border-orange-100 p-2 rounded w-16">
+                                                                <span className="text-xl font-bold text-orange-600 uppercase">{char}</span>
+                                                                <span className="text-xs text-orange-400">{count} kez</span>
+                                                            </div>
+                                                        ))}
+                                                    </div>
+                                                </div>
+                                                <div>
+                                                    <h4 className="text-sm font-semibold text-slate-700 mb-2">Asonans (Ünlüler)</h4>
+                                                    <div className="flex gap-2">
+                                                        {analysis.frequencies.assonance.map(([char, count]) => (
+                                                            <div key={char} className="flex flex-col items-center bg-teal-50 border border-teal-100 p-2 rounded w-16">
+                                                                <span className="text-xl font-bold text-teal-600 uppercase">{char}</span>
+                                                                <span className="text-xs text-teal-400">{count} kez</span>
+                                                            </div>
+                                                        ))}
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div className="bg-blue-50 border border-blue-100 p-4 rounded-lg flex items-start gap-3 text-sm text-blue-800">
+                                            <Icons.Info size={18} className="mt-0.5 shrink-0" />
+                                            <p>
+                                                <strong>Not:</strong> Bu araç algoritmik analiz yöntemleri kullanır. Aruz ölçüsü ve kesin redif/kafiye tespiti, kelimelerin kök ve ek bilgisine ihtiyaç duyduğundan %100 doğruluk için uzman kontrolü önerilir.
+                                            </p>
+                                        </div>
+                                    </React.Fragment>
+                                )}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            );
+        };
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<PoemAnalyzer />);
+    </script>
+        
+        <section id="alumni" class="py-24 bg-slate-900 text-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="lg:w-1/2">
+                        <h2 class="text-accent uppercase tracking-widest font-semibold mb-4 text-sm">Ünlü Mezunlarımız</h2>
+                        <h3 class="text-4xl md:text-5xl font-bold mb-8">"Ünlülerin Okulu" Olarak Afyon Lisesi</h3>
+                        <p class="text-xl text-slate-300 mb-12 italic leading-relaxed">
+                            Türkiye'ye sayısız değerli isim kazandıran okulumuz, devlet adamlarından sanatçılara kadar geniş bir yelpazede liderler yetiştirmiştir.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-8 mb-12">
+                            <div class="bg-white/10 p-6 rounded-2xl border border-white/20">
+                                <h4 class="font-bold text-xl mb-4 text-accent border-b border-accent/30 pb-2">Cumhurbaşkanlarımız</h4>
+                                <div class="space-y-4">
+                                    <div>
+                                        <p class="font-bold text-white">Süleyman Demirel</p>
+                                        <p class="text-xs text-slate-400">9. Cumhurbaşkanı & 7 Dönem Başbakan</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Emel Müftüoğlu</p>
+                                        <p class="text-xs text-slate-400">Ses sanatçısı </p>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white"> İsmail Hakkı Karadayı</p>
+                                        <p class="text-xs text-slate-400">22. TSK Genelkurmay Başkanı Orgeneral</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Ahmet Necdet Sezer</p>
+                                        <p class="text-xs text-slate-400">10. Cumhurbaşkanı & AYM Başkanı</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 p-6 rounded-2xl border border-white/20">
+                                <h4 class="font-bold text-xl mb-4 text-accent border-b border-accent/30 pb-2">Alanlar</h4>
+                                <ul class="text-sm space-y-2 text-slate-300">
+                                    <li class="flex justify-between"><span>Siyasetçiler</span> <span class="text-white font-bold">Çok Sayıda</span></li>
+                                    <li class="flex justify-between"><span>Akademisyenler</span> <span class="text-white font-bold">Yüzlerce</span></li>
+                                    <li class="flex justify-between"><span>Sanatçılar</span> <span class="text-white font-bold">Birçok</span></li>
+                                    <li class="flex justify-between"><span>Sporcular</span> <span class="text-white font-bold">Onlarca</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 bg-blue-900/40 p-10 rounded-3xl border border-blue-500/30">
+                        <h4 class="text-2xl font-bold mb-6">130 Yıllık Mükemmellik Geleneği</h4>
+                        <p class="text-slate-300 mb-8 leading-relaxed">
+                            Afyon Lisesi mezunları, siyasetten sanata, bilimden spora birçok alanda Türkiye'nin ve dünyanın önde gelen isimlerini oluşturmaktadır. Okulumuz, yetiştirdiği değerli bireylerle Türk eğitim tarihinde özel bir yere sahiptir.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="flex items-center space-x-3 bg-white/5 p-4 rounded-xl">
+                                <i class="fa-solid fa-check-circle text-accent"></i>
+                                <span>Liderlik</span>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-white/5 p-4 rounded-xl">
+                                <i class="fa-solid fa-check-circle text-accent"></i>
+                                <span>Bilim</span>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-white/5 p-4 rounded-xl">
+                                <i class="fa-solid fa-check-circle text-accent"></i>
+                                <span>Sanat</span>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-white/5 p-4 rounded-xl">
+                                <i class="fa-solid fa-check-circle text-accent"></i>
+                                <span>Spor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+<section id="gallery" class="py-24 bg-slate-50">
+    <div class="container mx-auto px-4 md:px-6">
+        <div class="text-center mb-20">
+            <h2 class="text-5xl font-bold text-blue-900 mb-6 font-serif">Başarı Grafiğimiz ve Haberler 📰</h2>
+            <div class="w-24 h-1 bg-blue-600 mx-auto rounded-full mb-6"></div>
+            <p class="text-xl text-slate-600 max-w-3xl mx-auto italic">Afyon Lisesi'nin tarihine yön veren öğrencilerimiz ve gurur tablolarımız.</p>
+        </div>
+
+        
+        <div class="space-y-16 max-w-6xl mx-auto">
+            
+            
+            <div class="flex flex-col md:flex-row bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://r.resimlink.com/m0tBvgn_Qq.jpg" alt="Mustafa Yiğit Dereli" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Uluslararası Başarı</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">Harvard HPAIR ve MIT LaunchX Kabulü</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p>Afyon Lisesi 12. sınıf öğrencisi <strong>Mustafa Yiğit Dereli</strong>, dünyanın önde gelen öğrenci konferanslarından Harvard Project for Asian and International Relations (HPAIR)’a katılmaya hak kazandı.</p>
+                        <p>Harvard Üniversitesi tarafından düzenlenen HPAIR, her yıl farklı ülkelerden seçilen üniversite ve yüksek lisans öğrencilerini, akademisyenleri ve alanında uzman isimleri bir araya getirerek ekonomi, teknoloji, küresel sağlık ve uluslararası ilişkiler gibi konular üzerine tartışma ortamı sunuyor.</p>
+                        <p>Dereli, lise yıllarında TÜBİTAK ve Teknofest projelerinde görev alarak bilimsel çalışmalarla ilgilenmeye başladı. Ayrıca Hacettepe Üniversitesi ve TÜBİTAK Marmara Araştırma Merkezi’nde gerçekleştirdiği çalışmalar ve eğitimlerle araştırma deneyimi kazandı.</p>
+                        <p>Henüz lise son sınıf öğrencisi olmasına rağmen uluslararası ölçekte düzenlenen seçkin bir konferansta Türkiye’yi ve Afyon'umuzu temsil edecektir. Ayrıca, dünya çapında seçkin öğrencilerin katıldığı MIT bağlantılı LaunchX Girişimcilik Bootcamp programına %90 burs kazanarak kabul edildi.</p>
+                        <p>Dumlupınar Bilsem aracılığıyla başvuruda bulunan Mustafa Yiğit Dereli, LaunchX Bootcamp kapsamında genç girişimcilerin küresel sorunlara yenilikçi çözümler üretmelerini destekleyen programda; fikir geliştirme, pazar analizi, prototip tasarımı (MVP) ve yatırımcı sunumu (pitch) gibi girişimcilik ekosisteminin temel adımlarını deneyimliyor.</p>
+                        <p>Özellikle biyoteknoloji ve çevre alanındaki projeleriyle dikkat çeken öğrencimizi başarısından dolayı tebrik ediyoruz.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="flex flex-col md:flex-row-reverse bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/resimler/2025_10/k_03210415_img20251003wa0048.jpg" alt="Trafik" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Sosyal Bilinç</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">Trafik Candır</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p>TRAFİK CANDIR
+
+ Trafik güvenliği,kuralları,emniyet kemerinin önemi ve kullanılması,okul servis araçlarına inme-binme konularında İl Emniyet Müdürlüğümüzde görevli trafik polisi sayın Murat ÇİTİL tarafından öğrencilerimiz okul bahçemizde bilgilendirildi.
+
+ İl Emniyet Müdürlüğümüze şükranlarımızı sunuyoruz.</p>
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="flex flex-col md:flex-row bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/resimler/2025_10/k_03211039_img20251003wa0067.jpg" alt="Oryantasyon" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-red-100 text-red-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Eğitim</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">Oryantasyon</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p>Okulumuz ek binasında eğitim görmekte olan 9.sınıf öğrencilerimiz “Oryantasyon Eğitimi” kapsamında okulumuz ana binasını ziyaret etti.
+
+“Afyon Lisesi Eğitim Müzesi” ni ziyaret ederek Oryantasyon Eğitimine başlayan öğrencilerimiz, sınıfları,okul idari birimlerini ve bölümlerini gezdikten sonra Okul Müdürümüz
+
+tarafından odasında misafir edildikten sonra hatıra fotoğrafıyla günü tamamladılar.</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="flex flex-col md:flex-row-reverse bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/resimler/2025_10/k_09085317_whatsappgorsel20251008saat17.41.16_5fa58aaf.jpg" alt="Camii" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-orange-100 text-orange-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Sosyal Bilinç</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">Camiler ve Din Görevlileri Haftası'nı Kutladık</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p>9-B sınıfı öğrencilerimizle Hz. Ali Camii imamı Fatih Özçelik hocamıza bir ziyaret gerçekleştirdik. Camiler ve Din Görevlileri Haftası'nı kutladık. Hocamızın güzel sesinden dinlediğimiz aşrı şerif ve ikramlarıyla gönlümüz şenlendi. Kendisine hizmetlerinde kolaylık ve başarılar diliyoruz.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="flex flex-col md:flex-row bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://r.resimlink.com/OuJDQF.png" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-orange-100 text-orange-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Sosyal Bilinç</span>
+                    </div>
+                     <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">Cumhuriyetimizin Kuruluşunun 102. Yılını Büyük bir Coşku İle Kutladık</h3>
+                     <p class="text-slate-600 text-lg leading-relaxed">Büyük Önderimiz Mustafa Kemal Atatürk’ün “En büyük eserim” dediği Cumhuriyetimizin 102. yılını büyük bir coşku ile kutladık.</p>
+                </div>
+            </div>
+
+            
+            <div class="flex flex-col md:flex-row bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/resimler/2025_12/k_16102725_sabahsporu.jpg" alt="Mustafa Yiğit Dereli" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Sabah Sporu</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">Sabah Egzersizleri İle Güne Zinde Başlıyoruz...</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p> <strong></strong></p>
+                        <p></p>
+                        <p></p>
+                        <p></p>
+                        <p></p>
+                        <p>Okulumuz “Okul Gelişim Projesi” kapsamında “Sabah Kültür-Fizik Hareketi Egzersizleri Projesi” ile öğrencilerimiz,öğretmenlerimiz ve tüm okul personelimizin katılımı ile beden eğitimi öğretmenlerimiz eşliğinde egzersiz hareketleri yapılarak sağlıklı yaşamın önemi vurgulandı.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="flex flex-col md:flex-row-reverse bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://r.resimlink.com/K5_h7azVJuI.png" alt="Oryantiring Takımı" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Spor Başarısı</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">Afyon Lisesinden 1 günde 2 kupa</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p>2 takım 2 kupayla döndüğümüz Oryantiring İl Şampiyonasında  okul genç kız ve genç erkekler -A kategorisinde okul takımlarımız her iki kategoride de il 3.sü olarak kuplarını kazanmışlardır.
+
+Sporcularımızı başarılardan dolayı kutluyoruz.
+
+Ayrıca bireysel olarak Belinay Taşköprü il 3.sü olarak ferdi derece elde etmiştir.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="flex flex-col md:flex-row bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/resimler/2025_12/k_05190506_2.jpg" alt="Bilek Güreşi" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-red-100 text-red-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Takım Sporları</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">Kros Erkek Takımımız İl Şampiyonasında İl 2.si Olmuştur</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p> <strong></strong> </p>
+                        <p>Okul sporları kapsamında düzenlenen, Genç Erkekler-A kategorisindeki Okullar arası Kros yarışmalarında, Kros Erkek Takımımız İl şampiyonasında İl 2.si</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row-reverse bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://r.resimlink.com/2hXabTR.jpg" alt="Basketbol" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-orange-100 text-orange-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Takım Sporları</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">Gençler A kategorisi Atletizm Kız ve Erkek Takımlarımız Madalyayla Döndüler 🏆🏆🏆</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p>Okul sporları kapsamında düzenlenen Gençler A kategorisi Atletizm kız ve erkek takımlarımız büyük bir özveri ve mücadele ile yarışlarda Afyon lisesinin adını kürsiye taşıdılar.
+
+Erkeler de okullar arasında il 2.liği alan okul erkek takımımız, 
+
+Kızlar da  okullar arasında il 3.lüğü deresini ve kupasını kazanarak okulumuza çift kupa ile döndüler. Tüm sporcularımızı başarılarından ve emeklerinden dolayı canı gönülden kutluyoruz.
+</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/resimler/2026_03/6d85cbe3bf8a1362e9bb5cd411891ac4.jpg" alt="Bilek Güreşi" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-red-100 text-red-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Takım Sporları</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">A Kategorisi Kız ve Erkek Dart Müsabakalarına Katıldık</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p> <strong></strong> </p>
+                        <p>Okul sporları kapsamında düzenlenen gençler A kategorisi kız ve erkek Dart takımlarımızla Afyon Lisesi olarak iki takım halinde müsabakalara katıldık. Sporcularımıza emeklerinden dolayı teşekkür ederiz.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row-reverse bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100 hover:shadow-blue-100 transition-shadow duration-500">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://r.resimlink.com/SoY2P-.png" alt="Basketbol" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-orange-100 text-orange-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Takım Sporları</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">AFYON LİSESİ GENÇ ERKEK - A BASKETBOL TAKIMIMIZ İL 3. SÜ OLMUŞTUR</h3>
+                    <div class="space-y-4 text-slate-600 text-lg leading-relaxed overflow-y-auto max-h-[350px] pr-4 custom-scrollbar">
+                        <p>AFYON LİSESİ GENÇ ERKEK - A BASKETBOL TAKIMIMIZ İL 3. SÜ OLMUŞTUR
+
+Okul sporları kapsamında düzenlenen Genç Erkekler-A kategorisindeki Basketbol Takımımız, büyük bir özveri ile çıktıkları son maçlarından galibiyetle döndüler. 
+
+Afyon Kocatepe Anadolu Lisesini 42- 36 skorla yenen takımımız İL 3.sü olarak sezonun maçlarını tamamlamışlardır. 
+
+Sporcularımızı ve beden eğitimi öğretmenlerimizi kutluyoruz.
+
+</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="flex flex-col md:flex-row bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100">
+                <div class="md:w-2/5 h-[500px] relative overflow-hidden">
+                    <img src="https://r.resimlink.com/27Bgwul3ac.png" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-8 md:p-12 flex flex-col justify-center">
+                    <div class="mb-4">
+                        <span class="bg-orange-100 text-orange-700 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider">Takım Sporları</span>
+                    </div>
+                     <h3 class="text-3xl font-bold text-slate-800 mb-6 leading-tight">AFYON LİSESİ GENÇ KIZ BASKETBOL TAKIMIMIZ İL 2. OLMUŞTUR</h3>
+                     <p class="text-slate-600 text-lg leading-relaxed">Okul sporları kapsamında düzenlenen Genç Kızlar - A Basketbol Takımımız, büyük bir özveri ve takım ruhuyla çıktıkları maçtan galibiyetle döndüler. 
+
+Kamil Miras Anadolu Lisesini 42 -14 skorla yenen takımımız İL 2.si olarak sezonun maçlarını tamamlamışlardır. 
+
+Sporcularımızı ve öğretmenlerimizi kutluyoruz.</p>
+                </div>
+            </div>
+        
+        <div class="mt-32 text-center bg-gradient-to-br from-blue-900 to-blue-800 p-16 rounded-[3rem] shadow-2xl text-white">
+            <h4 class="text-4xl font-bold mb-6 italic font-serif">Anlık Gelişmeler İçin</h4>
+            <p class="text-blue-100 mb-10 text-xl max-w-2xl mx-auto">Afyon Lisesi ailesinin bir parçası olun. Güncel etkinlikler, yarışma duyuruları ve başarı hikayelerimiz için bizi takip edin.</p>
+            <a href="https://www.instagram.com/afyon_lisesi" target="_blank" class="inline-flex items-center space-x-4 bg-white text-blue-900 px-10 py-5 rounded-full font-black text-lg hover:bg-blue-50 transition-all shadow-lg hover:-translate-y-1">
+                <i class="fa-brands fa-instagram text-3xl text-pink-600"></i>
+                <span>Instagram'da Bize Katılın</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<style>
+    
+    .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 10px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+    }
+</style>
+        
+        <section id="gallery" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-blue-900 mb-4">Galeri 📂</h2>
+                    <p class="text-lg text-slate-600">Tarihi binamız ve Spor başarılarımız</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/ceF5h6OL.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Tarihi Okul Binası</h5>
+                            <p class="text-sm opacity-80">Tarihi klasik mimari örneği</p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/K5_h7azVJuI.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Oryantiring</h5>
+                            <p class="text-sm opacity-80">2 takım 2 kupayla döndüğümüz Oryantiring İl Şampiyonasında  okul genç kız ve genç erkekler -A kategorisinde okul takımlarımız her iki kategoride de il 3.sü olarak kuplarını kazanmışlardır.
+
+Sporcularımızı başarılardan dolayı kutluyoruz.
+
+Ayrıca bireysel olarak Belinay Taşköprü il 3.sü olarak ferdi derece elde etmiştir.</p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/_sfy1T3M.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Bilek Güreşi</h5>
+                            <p class="text-sm opacity-80">Okulumuz 12.Sınıf öğrencisi Ali Şengül bilek güreşi musabakalarında 75 kiloda il 1. si</p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/SoY2P-.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Basketbol</h5>
+                            <p class="text-sm opacity-80">Erkek A Basketbol takımımız İl 3.sü</p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/27Bgwul3ac.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Basketbol</h5>
+                            <p class="text-sm opacity-80">Kız Basketbol takımımız İl 2.si</p>
+                        </div>
+                    </div>
+                             <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://resmim.net/cdn/2025/12/28/w8kDEj.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Kros</h5>
+                            <p class="text-sm opacity-80">Okul sporları kapsamında düzenlenen,
+Genç Erkekler-A kategorisindeki Okullar arası Kros yarışmalarında, Kros Erkek Takımımız İl şampiyonasında İl 2.si </p>
+                        </div>
+                    </div>
+                             <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/2hXabTR.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Atletizm</h5>
+                            <p class="text-sm opacity-80">Okul sporları kapsamında düzenlenen Gençler A kategorisi Atletizm kız ve erkek takımlarımız büyük bir özveri ve mücadele ile yarışlarda Afyon lisesinin adını kürsiye taşıdılar.
+
+Erkeler de okullar arasında il 2.liği alan okul erkek takımımız, 
+
+Kızlar da  okullar arasında il 3.lüğü deresini ve kupasını kazanarak okulumuza çift kupa ile döndüler. Tüm sporcularımızı başarılarından ve emeklerinden dolayı canı gönülden kutluyoruz. </p>
+                        </div>
+                    </div>
+                             <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/resimler/2026_02/b4b6e5aa14dea753801f878b9e044fba.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Satranç</h5>
+                            <p class="text-sm opacity-80">Okul sporları kapsamında düzenlenen satranç turnuvalarında, 10 takımın katıldığı turnuvada okulumuz il 5. si olmuştur. Öğrencilerimizi tebrik ediyoruz. </p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/resimler/2026_02/ee6308bff57070ec182be6c8abbf7b25.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Eskrim</h5>
+                            <p class="text-sm opacity-80">Okullar arası genç erkekler eskrim müsabakalarında 10/E sınıfı öğrencilerimizden Kaan Ertaş il 2. si olmuştur. </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center bg-slate-50 p-12 rounded-3xl border border-slate-200">
+                    <h4 class="text-2xl font-bold text-blue-900 mb-4">Daha Fazla Fotoğraf İçin</h4>
+                    <p class="text-slate-600 mb-8 max-w-2xl mx-auto">Afyon Lisesi'nin tarihi binası, öğrencileri ve etkinliklerinden daha fazla fotoğraf görmek için resmi Instagram sayfamızı ziyaret edebilirsiniz.</p>
+                    <a href="https://www.instagram.com/afyon_lisesi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="inline-flex items-center space-x-3 bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-full font-bold hover:shadow-xl transition-all">
+                        <i class="fa-brands fa-instagram text-xl"></i>
+                        <span>Instagram Sayfamız</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    
+    <div id="history-page" class="hidden-page pt-32 pb-24 bg-slate-50 min-h-screen">
+        <div class="container mx-auto px-6">
+            
+            <div class="flex items-center justify-between mb-12 border-b border-slate-300 pb-6">
+                <div class="flex items-center space-x-4">
+                    <img src="https://r.resimlink.com/QS9aJ8b0GrmT.png" alt="MEB Logo" class="h-16">
+                    <div>
+                        <h2 class="text-2xl font-bold text-blue-900">TARİHÎ 100 LİSE</h2>
+                        <p class="text-slate-500 text-sm">(İNTERAKTİF HARİTA)</p>
+                    </div>
+                </div>
+                <button onclick="showPage('main')" class="text-blue-900 font-bold flex items-center hover:underline">
+                    <i class="fa-solid fa-arrow-left mr-2"></i> Ana Sayfaya Dön
+                </button>
+            </div>
+
+            <div class="max-w-5xl mx-auto bg-white p-12 rounded-3xl shadow-2xl space-y-8 text-slate-700 leading-relaxed text-lg">
+                <div class="bg-blue-50 border-l-4 border-blue-900 p-6 italic mb-10">
+                    Okul ile ilgili ilk bilgilere ilk defa “Afyon Rüşdiye Mektebi” adı altında 1912 yılında Servet-i Fünun dergisinde yayınlanan bir yıllıkta rastlanmaktadır. Yıllığın (Salname) kronoloji bölümünde Merkez Rüştiyelerinin Küşatı (açılışı) kısmında okulun kuruluşu Ağustos 1894 olarak belirtilmiştir.
+                </div>
+
+                <p>
+                    Rüştiye sınıfları oluşturulduktan sonra bunların üzerine idâdî sınıfları da açılmıştır. Karahisar-ı Sahip İdâdîsi de Birinci Dünya Savaşı’na kadar içinde rüştiye olmak üzere eğitim ve öğretim görevini sürdürmüştür (1894-1912). Bu dönemde okulun üç rüştiye ve iki idâdî sınıfı bulunmaktaydı. İdâdîlere meslek bölümleri açılmasına karar verildiğinde Afyon’da ancak Ticaret Bölümü açılabilmiş ve bu bölüme pek az öğrenci kaydolabilmiştir.
+                </p>
+
+                <p>
+                    İdâdî’nin ilk binası Mecidiye’de, Paşa Camii karşısında mevcut bulunan Rüştiye Mektebi’nin üst katıydı ve ilk kadrosunda 5 öğretmen ile 3 hademe bulunuyordu. Okulda 61 öğrenci eğitim öğretim görmekteydi. 5 yıllık olan Karahisar-ı Sahip İdâdîsi, daha sonra Mecidiye’deki bu okul binasını bırakarak Yukarı Pazar’daki eski Namık Kemal İlkokulunun binasına taşınmıştır. 1897-1898 öğretim yılında 80 öğrencisi, 1321 tarihli Maarif Salnamesi’nde ise 6 öğretmen ve 92 öğrencisi olduğu görülmektedir.
+                </p>
+
+                <div class="bg-slate-100 p-8 rounded-2xl border-l-4 border-accent">
+                    <h4 class="font-bold text-blue-900 text-xl mb-4">Mevcut Binanın İnşaatı</h4>
+                    <p>
+                        Şimdiki ana taş binanın yapımına 19 Mayıs 1914’te başlanmış ve Ekim 1916’da iki yılı aşkın bir sürede özellikle Birinci Dünya Savaşı’nın bunalımlı devreleri arasında bitirilmiştir. Yapı Türk mimarisinin son gelişmelerini gösteren neo-klasik üsluptadır. Giriş mermer başlıklı basamaklarla döşeli olup, yapının ön ve yan duvarları Osmanlı çini sanatının en güzel örnekleri ile süslüdür. Duvar ise yontma taştandır.
+                    </p>
+                </div>
+
+                <p>
+                    1916 yılından itibaren okul kendi binasında 5 sınıflı idâdî olarak eğitim ve öğretimini sürdürmüştür. 1921-1922 yılında ise 9 sınıflı sultânîye çevrilmiştir. 1923-1926 yılları arasında ilk ve orta kısımlı ortaokul olarak çalışmaya başlamıştır. 1926 yılında artan öğrenci sayısı nedeniyle orta kısımdan ilk kısımlar ayrılmış, boşalan sınıflara pedagoji bölümü eklenmiş ve öğrenim süresi 2 yıl olan pedagojili ortaokul şeklinde eğitim ve öğretim hayatını sürdürmüştür.
+                </p>
+
+                <p>
+                    1929-1930 öğretim yılı döneminde ortaokul, kentin ve çevre ilçelerin artan nüfusu ve duyulan lise ihtiyacını karşılamak amacı ile liseye dönüştürülmüştür. Bu arada pedagoji bölümlerinin sayısı da artırılmıştır. İhtiyacı karşılamak üzere 1931 yılında yatılı öğrenci kabul edilmeye başlanmıştır.
+                </p>
+
+                <p>
+                    Lisenin artan ihtiyacını karşılamak üzere 1937 yılında ana binanın yanındaki yerde Dumlupınar İlkokulu satın alınmış büyük onarımdan geçirilerek, yemekhane kısmı yaptırılmıştır. 1942 yılında yeni binaya eklenti yapılmış, okula yeni dershaneler ve laboratuvarlar kazandırılmıştır.
+                </p>
+
+                <p>
+                    1971-1972 öğretim yılı başlangıcı ile birlikte diğer liselerin çoğunda uygulandığı üzere Fen Deneme Lisesi olarak yeni ders yılına başlamıştır. Aynı yıl ortaokul kısmı resmen kapatılmıştır. 7 Haziran 1994 tarihinde yeni binanın temeli atılmış, yapılan binalar ana bina ile aynı mimariye sahip olup 26 derslik ve laboratuarlar, 300 kişilik konferans salonu ve olimpik ölçülerde kapalı spor salonundan oluşmaktadır.
+                </p>
+
+                <div class="text-center pt-8">
+                    <button onclick="showPage('main')" class="bg-blue-900 text-white px-10 py-4 rounded-xl font-bold hover:bg-blue-800 transition shadow-xl">
+                        Ana Sayfaya Geri Dön
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <footer class="bg-slate-950 text-white pt-20 pb-10">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="bg-white text-slate-900 px-3 py-1 rounded font-bold">1894</div>
+                        <span class="text-2xl font-bold">Afyon Lisesi</span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed mb-6">
+                        Türkiye'nin en köklü eğitim kurumlarından biri olan Afyon Lisesi, 130 yıldır mükemmellik geleneğini sürdürmektedir.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-900 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/afyon_lisesi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-900 transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-900 transition"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-6 border-l-4 border-accent pl-3 uppercase tracking-widest text-sm">Hızlı Linkler</h5>
+                    <ul class="space-y-3 text-slate-400">
+                        <li><a href="#about" class="hover:text-white transition">Hakkımızda</a></li>
+                        <li><a href="#history" class="hover:text-white transition">Tarihçe</a></li>
+                        <li><a href="#architecture" class="hover:text-white transition">Mimari</a></li>
+                        <li><a href="#alumni" class="hover:text-white transition">Mezunlarımız</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-6 border-l-4 border-accent pl-3 uppercase tracking-widest text-sm">Kaynaklar</h5>
+                    <ul class="space-y-3 text-slate-400 text-sm">
+                        <li><a href="https://afyonlisesi.meb.k12.tr/" target="_blank" class="hover:text-white flex items-center"><i class="fa-solid fa-link mr-2 text-accent"></i> MEB Resmi Sayfa</a></li>
+                        <li><a href="https://www.instagram.com/afyon_lisesi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="hover:text-white flex items-center"><i class="fa-solid fa-camera mr-2 text-accent"></i> Instagram</a></li>
+                        <li><a href="https://tr.wikipedia.org/wiki/Afyon_Lisesi" target="_blank" class="hover:text-white flex items-center"><i class="fa-solid fa-book mr-2 text-accent"></i> Vikipedi</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-6 border-l-4 border-accent pl-3 uppercase tracking-widest text-sm">İletişim</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot mt-1 mr-3 text-accent"></i>
+                            <span>Afyonkarahisar, Türkiye</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone mr-3 text-accent"></i>
+                            <span>MEB Resmi İletişim</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-globe mr-3 text-accent"></i>
+                            <span>Resmi Web Sitesi</span>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-phone mr-3 text-accent"></i>
+                            <span>(0272) 213 87 71</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-10 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
+                <p>&copy; 2026 Afyon Lisesi. Tüm hakları saklıdır. 1894'ten beri eğitimde mükemmellik.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition">Gizlilik Politikası</a>
+                    <a href="#" class="hover:text-white transition">Kullanım Şartları</a>
+                    <div class="mt-8 text-center text-[8px] text-slate-400">
+    <a href="#" class="hover:text-white transition">Made By EA</a>
+</div>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-base text-white bg-slate-700 border border-blue-900 shadow-lg p-6 rounded-xl max-w-2xl mx-auto">
+                Okul genç dimağlara, insanlığa hürmeti, millet ve memlekete muhabbeti, şeref-i istiklâli öğretir. 𝒦.𝒜𝓉𝒶𝓉𝓊̈𝓇𝓀
+            </div>
+            <div class="mt-8 text-center text-xs text-slate-600">
+                Bu web sitesi Afyon Lisesi'nin tarihi ve mimarisini tanıtmak amacıyla hazırlanmıştır. Made by EA
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            const mainPage = document.getElementById('main-page');
+            const historyPage = document.getElementById('history-page');
+            
+            if (pageId === 'history') {
+                mainPage.classList.remove('active-page');
+                mainPage.classList.add('hidden-page');
+                historyPage.classList.remove('hidden-page');
+                historyPage.classList.add('active-page');
+                window.scrollTo(0, 0);
+            } else {
+                historyPage.classList.remove('active-page');
+                historyPage.classList.add('hidden-page');
+                mainPage.classList.remove('hidden-page');
+                mainPage.classList.add('active-page');
+                window.scrollTo(0, 0);
+            }
+        }
+
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
